@@ -1,0 +1,3674 @@
+[
+  {
+    "split": "test",
+    "family": "tent",
+    "case": 0,
+    "label": 0,
+    "layout": "mixed",
+    "source": "A | finish blue\nC | rainfly excluded\nB | comes with rainfly\nA | reference 365\nC | reference 597\nB | reference 623",
+    "claim": "The B version of the tent comes with rainfly."
+  },
+  {
+    "split": "test",
+    "family": "tent",
+    "case": 0,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | finish blue\nA | reference 365\nC | rainfly excluded\nC | reference 597\nB | comes with rainfly\nB | reference 623",
+    "claim": "The B version of the tent comes with rainfly."
+  },
+  {
+    "split": "test",
+    "family": "tent",
+    "case": 0,
+    "label": 1,
+    "layout": "mixed",
+    "source": "A | finish blue\nC | rainfly excluded\nB | comes with rainfly\nA | reference 365\nC | reference 597\nB | reference 623",
+    "claim": "The C version of the tent comes with rainfly."
+  },
+  {
+    "split": "test",
+    "family": "tent",
+    "case": 0,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | finish blue\nA | reference 365\nC | rainfly excluded\nC | reference 597\nB | comes with rainfly\nB | reference 623",
+    "claim": "The C version of the tent comes with rainfly."
+  },
+  {
+    "split": "test",
+    "family": "tent",
+    "case": 0,
+    "label": 2,
+    "layout": "mixed",
+    "source": "A | finish blue\nC | rainfly excluded\nB | comes with rainfly\nA | reference 365\nC | reference 597\nB | reference 623",
+    "claim": "The A version of the tent comes with rainfly."
+  },
+  {
+    "split": "test",
+    "family": "tent",
+    "case": 0,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | finish blue\nA | reference 365\nC | rainfly excluded\nC | reference 597\nB | comes with rainfly\nB | reference 623",
+    "claim": "The A version of the tent comes with rainfly."
+  },
+  {
+    "split": "test",
+    "family": "tent",
+    "case": 1,
+    "label": 0,
+    "layout": "mixed",
+    "source": "A | reference 220\nC | reference 879\nB | reference 607\nA | comes with rainfly\nC | rainfly excluded\nB | finish blue",
+    "claim": "The A version of the tent comes with rainfly."
+  },
+  {
+    "split": "test",
+    "family": "tent",
+    "case": 1,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | reference 220\nA | comes with rainfly\nC | reference 879\nC | rainfly excluded\nB | reference 607\nB | finish blue",
+    "claim": "The A version of the tent comes with rainfly."
+  },
+  {
+    "split": "test",
+    "family": "tent",
+    "case": 1,
+    "label": 1,
+    "layout": "mixed",
+    "source": "A | reference 220\nC | reference 879\nB | reference 607\nA | comes with rainfly\nC | rainfly excluded\nB | finish blue",
+    "claim": "The C version of the tent comes with rainfly."
+  },
+  {
+    "split": "test",
+    "family": "tent",
+    "case": 1,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | reference 220\nA | comes with rainfly\nC | reference 879\nC | rainfly excluded\nB | reference 607\nB | finish blue",
+    "claim": "The C version of the tent comes with rainfly."
+  },
+  {
+    "split": "test",
+    "family": "tent",
+    "case": 1,
+    "label": 2,
+    "layout": "mixed",
+    "source": "A | reference 220\nC | reference 879\nB | reference 607\nA | comes with rainfly\nC | rainfly excluded\nB | finish blue",
+    "claim": "The B version of the tent comes with rainfly."
+  },
+  {
+    "split": "test",
+    "family": "tent",
+    "case": 1,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | reference 220\nA | comes with rainfly\nC | reference 879\nC | rainfly excluded\nB | reference 607\nB | finish blue",
+    "claim": "The B version of the tent comes with rainfly."
+  },
+  {
+    "split": "test",
+    "family": "tent",
+    "case": 2,
+    "label": 0,
+    "layout": "mixed",
+    "source": "A | comes with rainfly\nB | finish blue\nC | rainfly excluded\nA | reference 469\nB | reference 955\nC | reference 273",
+    "claim": "The A version of the tent comes with rainfly."
+  },
+  {
+    "split": "test",
+    "family": "tent",
+    "case": 2,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | comes with rainfly\nA | reference 469\nB | finish blue\nB | reference 955\nC | rainfly excluded\nC | reference 273",
+    "claim": "The A version of the tent comes with rainfly."
+  },
+  {
+    "split": "test",
+    "family": "tent",
+    "case": 2,
+    "label": 1,
+    "layout": "mixed",
+    "source": "A | comes with rainfly\nB | finish blue\nC | rainfly excluded\nA | reference 469\nB | reference 955\nC | reference 273",
+    "claim": "The C version of the tent comes with rainfly."
+  },
+  {
+    "split": "test",
+    "family": "tent",
+    "case": 2,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | comes with rainfly\nA | reference 469\nB | finish blue\nB | reference 955\nC | rainfly excluded\nC | reference 273",
+    "claim": "The C version of the tent comes with rainfly."
+  },
+  {
+    "split": "test",
+    "family": "tent",
+    "case": 2,
+    "label": 2,
+    "layout": "mixed",
+    "source": "A | comes with rainfly\nB | finish blue\nC | rainfly excluded\nA | reference 469\nB | reference 955\nC | reference 273",
+    "claim": "The B version of the tent comes with rainfly."
+  },
+  {
+    "split": "test",
+    "family": "tent",
+    "case": 2,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | comes with rainfly\nA | reference 469\nB | finish blue\nB | reference 955\nC | rainfly excluded\nC | reference 273",
+    "claim": "The B version of the tent comes with rainfly."
+  },
+  {
+    "split": "test",
+    "family": "tent",
+    "case": 3,
+    "label": 0,
+    "layout": "mixed",
+    "source": "B | reference 585\nA | reference 718\nC | reference 740\nB | finish blue\nA | comes with rainfly\nC | rainfly excluded",
+    "claim": "The A version of the tent comes with rainfly."
+  },
+  {
+    "split": "test",
+    "family": "tent",
+    "case": 3,
+    "label": 0,
+    "layout": "grouped",
+    "source": "B | reference 585\nB | finish blue\nA | reference 718\nA | comes with rainfly\nC | reference 740\nC | rainfly excluded",
+    "claim": "The A version of the tent comes with rainfly."
+  },
+  {
+    "split": "test",
+    "family": "tent",
+    "case": 3,
+    "label": 1,
+    "layout": "mixed",
+    "source": "B | reference 585\nA | reference 718\nC | reference 740\nB | finish blue\nA | comes with rainfly\nC | rainfly excluded",
+    "claim": "The C version of the tent comes with rainfly."
+  },
+  {
+    "split": "test",
+    "family": "tent",
+    "case": 3,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | reference 585\nB | finish blue\nA | reference 718\nA | comes with rainfly\nC | reference 740\nC | rainfly excluded",
+    "claim": "The C version of the tent comes with rainfly."
+  },
+  {
+    "split": "test",
+    "family": "tent",
+    "case": 3,
+    "label": 2,
+    "layout": "mixed",
+    "source": "B | reference 585\nA | reference 718\nC | reference 740\nB | finish blue\nA | comes with rainfly\nC | rainfly excluded",
+    "claim": "The B version of the tent comes with rainfly."
+  },
+  {
+    "split": "test",
+    "family": "tent",
+    "case": 3,
+    "label": 2,
+    "layout": "grouped",
+    "source": "B | reference 585\nB | finish blue\nA | reference 718\nA | comes with rainfly\nC | reference 740\nC | rainfly excluded",
+    "claim": "The B version of the tent comes with rainfly."
+  },
+  {
+    "split": "test",
+    "family": "kayak",
+    "case": 0,
+    "label": 0,
+    "layout": "mixed",
+    "source": "A | comes with paddle\nC | finish blue\nB | paddle excluded\nA | reference 889\nC | reference 822\nB | reference 278",
+    "claim": "The A version of the kayak comes with paddle."
+  },
+  {
+    "split": "test",
+    "family": "kayak",
+    "case": 0,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | comes with paddle\nA | reference 889\nC | finish blue\nC | reference 822\nB | paddle excluded\nB | reference 278",
+    "claim": "The A version of the kayak comes with paddle."
+  },
+  {
+    "split": "test",
+    "family": "kayak",
+    "case": 0,
+    "label": 1,
+    "layout": "mixed",
+    "source": "A | comes with paddle\nC | finish blue\nB | paddle excluded\nA | reference 889\nC | reference 822\nB | reference 278",
+    "claim": "The B version of the kayak comes with paddle."
+  },
+  {
+    "split": "test",
+    "family": "kayak",
+    "case": 0,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | comes with paddle\nA | reference 889\nC | finish blue\nC | reference 822\nB | paddle excluded\nB | reference 278",
+    "claim": "The B version of the kayak comes with paddle."
+  },
+  {
+    "split": "test",
+    "family": "kayak",
+    "case": 0,
+    "label": 2,
+    "layout": "mixed",
+    "source": "A | comes with paddle\nC | finish blue\nB | paddle excluded\nA | reference 889\nC | reference 822\nB | reference 278",
+    "claim": "The C version of the kayak comes with paddle."
+  },
+  {
+    "split": "test",
+    "family": "kayak",
+    "case": 0,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | comes with paddle\nA | reference 889\nC | finish blue\nC | reference 822\nB | paddle excluded\nB | reference 278",
+    "claim": "The C version of the kayak comes with paddle."
+  },
+  {
+    "split": "test",
+    "family": "kayak",
+    "case": 1,
+    "label": 0,
+    "layout": "mixed",
+    "source": "B | reference 149\nA | reference 578\nC | reference 779\nB | finish blue\nA | paddle excluded\nC | comes with paddle",
+    "claim": "The C version of the kayak comes with paddle."
+  },
+  {
+    "split": "test",
+    "family": "kayak",
+    "case": 1,
+    "label": 0,
+    "layout": "grouped",
+    "source": "B | reference 149\nB | finish blue\nA | reference 578\nA | paddle excluded\nC | reference 779\nC | comes with paddle",
+    "claim": "The C version of the kayak comes with paddle."
+  },
+  {
+    "split": "test",
+    "family": "kayak",
+    "case": 1,
+    "label": 1,
+    "layout": "mixed",
+    "source": "B | reference 149\nA | reference 578\nC | reference 779\nB | finish blue\nA | paddle excluded\nC | comes with paddle",
+    "claim": "The A version of the kayak comes with paddle."
+  },
+  {
+    "split": "test",
+    "family": "kayak",
+    "case": 1,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | reference 149\nB | finish blue\nA | reference 578\nA | paddle excluded\nC | reference 779\nC | comes with paddle",
+    "claim": "The A version of the kayak comes with paddle."
+  },
+  {
+    "split": "test",
+    "family": "kayak",
+    "case": 1,
+    "label": 2,
+    "layout": "mixed",
+    "source": "B | reference 149\nA | reference 578\nC | reference 779\nB | finish blue\nA | paddle excluded\nC | comes with paddle",
+    "claim": "The B version of the kayak comes with paddle."
+  },
+  {
+    "split": "test",
+    "family": "kayak",
+    "case": 1,
+    "label": 2,
+    "layout": "grouped",
+    "source": "B | reference 149\nB | finish blue\nA | reference 578\nA | paddle excluded\nC | reference 779\nC | comes with paddle",
+    "claim": "The B version of the kayak comes with paddle."
+  },
+  {
+    "split": "test",
+    "family": "kayak",
+    "case": 2,
+    "label": 0,
+    "layout": "mixed",
+    "source": "B | paddle excluded\nA | comes with paddle\nC | finish blue\nB | reference 829\nA | reference 667\nC | reference 776",
+    "claim": "The A version of the kayak comes with paddle."
+  },
+  {
+    "split": "test",
+    "family": "kayak",
+    "case": 2,
+    "label": 0,
+    "layout": "grouped",
+    "source": "B | paddle excluded\nB | reference 829\nA | comes with paddle\nA | reference 667\nC | finish blue\nC | reference 776",
+    "claim": "The A version of the kayak comes with paddle."
+  },
+  {
+    "split": "test",
+    "family": "kayak",
+    "case": 2,
+    "label": 1,
+    "layout": "mixed",
+    "source": "B | paddle excluded\nA | comes with paddle\nC | finish blue\nB | reference 829\nA | reference 667\nC | reference 776",
+    "claim": "The B version of the kayak comes with paddle."
+  },
+  {
+    "split": "test",
+    "family": "kayak",
+    "case": 2,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | paddle excluded\nB | reference 829\nA | comes with paddle\nA | reference 667\nC | finish blue\nC | reference 776",
+    "claim": "The B version of the kayak comes with paddle."
+  },
+  {
+    "split": "test",
+    "family": "kayak",
+    "case": 2,
+    "label": 2,
+    "layout": "mixed",
+    "source": "B | paddle excluded\nA | comes with paddle\nC | finish blue\nB | reference 829\nA | reference 667\nC | reference 776",
+    "claim": "The C version of the kayak comes with paddle."
+  },
+  {
+    "split": "test",
+    "family": "kayak",
+    "case": 2,
+    "label": 2,
+    "layout": "grouped",
+    "source": "B | paddle excluded\nB | reference 829\nA | comes with paddle\nA | reference 667\nC | finish blue\nC | reference 776",
+    "claim": "The C version of the kayak comes with paddle."
+  },
+  {
+    "split": "test",
+    "family": "kayak",
+    "case": 3,
+    "label": 0,
+    "layout": "mixed",
+    "source": "B | reference 179\nA | reference 805\nC | reference 717\nB | paddle excluded\nA | finish blue\nC | comes with paddle",
+    "claim": "The C version of the kayak comes with paddle."
+  },
+  {
+    "split": "test",
+    "family": "kayak",
+    "case": 3,
+    "label": 0,
+    "layout": "grouped",
+    "source": "B | reference 179\nB | paddle excluded\nA | reference 805\nA | finish blue\nC | reference 717\nC | comes with paddle",
+    "claim": "The C version of the kayak comes with paddle."
+  },
+  {
+    "split": "test",
+    "family": "kayak",
+    "case": 3,
+    "label": 1,
+    "layout": "mixed",
+    "source": "B | reference 179\nA | reference 805\nC | reference 717\nB | paddle excluded\nA | finish blue\nC | comes with paddle",
+    "claim": "The B version of the kayak comes with paddle."
+  },
+  {
+    "split": "test",
+    "family": "kayak",
+    "case": 3,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | reference 179\nB | paddle excluded\nA | reference 805\nA | finish blue\nC | reference 717\nC | comes with paddle",
+    "claim": "The B version of the kayak comes with paddle."
+  },
+  {
+    "split": "test",
+    "family": "kayak",
+    "case": 3,
+    "label": 2,
+    "layout": "mixed",
+    "source": "B | reference 179\nA | reference 805\nC | reference 717\nB | paddle excluded\nA | finish blue\nC | comes with paddle",
+    "claim": "The A version of the kayak comes with paddle."
+  },
+  {
+    "split": "test",
+    "family": "kayak",
+    "case": 3,
+    "label": 2,
+    "layout": "grouped",
+    "source": "B | reference 179\nB | paddle excluded\nA | reference 805\nA | finish blue\nC | reference 717\nC | comes with paddle",
+    "claim": "The A version of the kayak comes with paddle."
+  },
+  {
+    "split": "test",
+    "family": "violin",
+    "case": 0,
+    "label": 0,
+    "layout": "mixed",
+    "source": "C | bow excluded\nA | comes with bow\nB | finish blue\nC | reference 980\nA | reference 246\nB | reference 732",
+    "claim": "The A version of the violin comes with bow."
+  },
+  {
+    "split": "test",
+    "family": "violin",
+    "case": 0,
+    "label": 0,
+    "layout": "grouped",
+    "source": "C | bow excluded\nC | reference 980\nA | comes with bow\nA | reference 246\nB | finish blue\nB | reference 732",
+    "claim": "The A version of the violin comes with bow."
+  },
+  {
+    "split": "test",
+    "family": "violin",
+    "case": 0,
+    "label": 1,
+    "layout": "mixed",
+    "source": "C | bow excluded\nA | comes with bow\nB | finish blue\nC | reference 980\nA | reference 246\nB | reference 732",
+    "claim": "The C version of the violin comes with bow."
+  },
+  {
+    "split": "test",
+    "family": "violin",
+    "case": 0,
+    "label": 1,
+    "layout": "grouped",
+    "source": "C | bow excluded\nC | reference 980\nA | comes with bow\nA | reference 246\nB | finish blue\nB | reference 732",
+    "claim": "The C version of the violin comes with bow."
+  },
+  {
+    "split": "test",
+    "family": "violin",
+    "case": 0,
+    "label": 2,
+    "layout": "mixed",
+    "source": "C | bow excluded\nA | comes with bow\nB | finish blue\nC | reference 980\nA | reference 246\nB | reference 732",
+    "claim": "The B version of the violin comes with bow."
+  },
+  {
+    "split": "test",
+    "family": "violin",
+    "case": 0,
+    "label": 2,
+    "layout": "grouped",
+    "source": "C | bow excluded\nC | reference 980\nA | comes with bow\nA | reference 246\nB | finish blue\nB | reference 732",
+    "claim": "The B version of the violin comes with bow."
+  },
+  {
+    "split": "test",
+    "family": "violin",
+    "case": 1,
+    "label": 0,
+    "layout": "mixed",
+    "source": "A | reference 103\nC | reference 389\nB | reference 898\nA | comes with bow\nC | finish blue\nB | bow excluded",
+    "claim": "The A version of the violin comes with bow."
+  },
+  {
+    "split": "test",
+    "family": "violin",
+    "case": 1,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | reference 103\nA | comes with bow\nC | reference 389\nC | finish blue\nB | reference 898\nB | bow excluded",
+    "claim": "The A version of the violin comes with bow."
+  },
+  {
+    "split": "test",
+    "family": "violin",
+    "case": 1,
+    "label": 1,
+    "layout": "mixed",
+    "source": "A | reference 103\nC | reference 389\nB | reference 898\nA | comes with bow\nC | finish blue\nB | bow excluded",
+    "claim": "The B version of the violin comes with bow."
+  },
+  {
+    "split": "test",
+    "family": "violin",
+    "case": 1,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | reference 103\nA | comes with bow\nC | reference 389\nC | finish blue\nB | reference 898\nB | bow excluded",
+    "claim": "The B version of the violin comes with bow."
+  },
+  {
+    "split": "test",
+    "family": "violin",
+    "case": 1,
+    "label": 2,
+    "layout": "mixed",
+    "source": "A | reference 103\nC | reference 389\nB | reference 898\nA | comes with bow\nC | finish blue\nB | bow excluded",
+    "claim": "The C version of the violin comes with bow."
+  },
+  {
+    "split": "test",
+    "family": "violin",
+    "case": 1,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | reference 103\nA | comes with bow\nC | reference 389\nC | finish blue\nB | reference 898\nB | bow excluded",
+    "claim": "The C version of the violin comes with bow."
+  },
+  {
+    "split": "test",
+    "family": "violin",
+    "case": 2,
+    "label": 0,
+    "layout": "mixed",
+    "source": "A | finish blue\nB | comes with bow\nC | bow excluded\nA | reference 994\nB | reference 302\nC | reference 300",
+    "claim": "The B version of the violin comes with bow."
+  },
+  {
+    "split": "test",
+    "family": "violin",
+    "case": 2,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | finish blue\nA | reference 994\nB | comes with bow\nB | reference 302\nC | bow excluded\nC | reference 300",
+    "claim": "The B version of the violin comes with bow."
+  },
+  {
+    "split": "test",
+    "family": "violin",
+    "case": 2,
+    "label": 1,
+    "layout": "mixed",
+    "source": "A | finish blue\nB | comes with bow\nC | bow excluded\nA | reference 994\nB | reference 302\nC | reference 300",
+    "claim": "The C version of the violin comes with bow."
+  },
+  {
+    "split": "test",
+    "family": "violin",
+    "case": 2,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | finish blue\nA | reference 994\nB | comes with bow\nB | reference 302\nC | bow excluded\nC | reference 300",
+    "claim": "The C version of the violin comes with bow."
+  },
+  {
+    "split": "test",
+    "family": "violin",
+    "case": 2,
+    "label": 2,
+    "layout": "mixed",
+    "source": "A | finish blue\nB | comes with bow\nC | bow excluded\nA | reference 994\nB | reference 302\nC | reference 300",
+    "claim": "The A version of the violin comes with bow."
+  },
+  {
+    "split": "test",
+    "family": "violin",
+    "case": 2,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | finish blue\nA | reference 994\nB | comes with bow\nB | reference 302\nC | bow excluded\nC | reference 300",
+    "claim": "The A version of the violin comes with bow."
+  },
+  {
+    "split": "test",
+    "family": "violin",
+    "case": 3,
+    "label": 0,
+    "layout": "mixed",
+    "source": "A | reference 714\nB | reference 317\nC | reference 129\nA | comes with bow\nB | finish blue\nC | bow excluded",
+    "claim": "The A version of the violin comes with bow."
+  },
+  {
+    "split": "test",
+    "family": "violin",
+    "case": 3,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | reference 714\nA | comes with bow\nB | reference 317\nB | finish blue\nC | reference 129\nC | bow excluded",
+    "claim": "The A version of the violin comes with bow."
+  },
+  {
+    "split": "test",
+    "family": "violin",
+    "case": 3,
+    "label": 1,
+    "layout": "mixed",
+    "source": "A | reference 714\nB | reference 317\nC | reference 129\nA | comes with bow\nB | finish blue\nC | bow excluded",
+    "claim": "The C version of the violin comes with bow."
+  },
+  {
+    "split": "test",
+    "family": "violin",
+    "case": 3,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | reference 714\nA | comes with bow\nB | reference 317\nB | finish blue\nC | reference 129\nC | bow excluded",
+    "claim": "The C version of the violin comes with bow."
+  },
+  {
+    "split": "test",
+    "family": "violin",
+    "case": 3,
+    "label": 2,
+    "layout": "mixed",
+    "source": "A | reference 714\nB | reference 317\nC | reference 129\nA | comes with bow\nB | finish blue\nC | bow excluded",
+    "claim": "The B version of the violin comes with bow."
+  },
+  {
+    "split": "test",
+    "family": "violin",
+    "case": 3,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | reference 714\nA | comes with bow\nB | reference 317\nB | finish blue\nC | reference 129\nC | bow excluded",
+    "claim": "The B version of the violin comes with bow."
+  },
+  {
+    "split": "test",
+    "family": "desk",
+    "case": 0,
+    "label": 0,
+    "layout": "mixed",
+    "source": "A | finish blue\nB | drawer excluded\nC | comes with drawer\nA | reference 101\nB | reference 602\nC | reference 454",
+    "claim": "The C version of the desk comes with drawer."
+  },
+  {
+    "split": "test",
+    "family": "desk",
+    "case": 0,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | finish blue\nA | reference 101\nB | drawer excluded\nB | reference 602\nC | comes with drawer\nC | reference 454",
+    "claim": "The C version of the desk comes with drawer."
+  },
+  {
+    "split": "test",
+    "family": "desk",
+    "case": 0,
+    "label": 1,
+    "layout": "mixed",
+    "source": "A | finish blue\nB | drawer excluded\nC | comes with drawer\nA | reference 101\nB | reference 602\nC | reference 454",
+    "claim": "The B version of the desk comes with drawer."
+  },
+  {
+    "split": "test",
+    "family": "desk",
+    "case": 0,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | finish blue\nA | reference 101\nB | drawer excluded\nB | reference 602\nC | comes with drawer\nC | reference 454",
+    "claim": "The B version of the desk comes with drawer."
+  },
+  {
+    "split": "test",
+    "family": "desk",
+    "case": 0,
+    "label": 2,
+    "layout": "mixed",
+    "source": "A | finish blue\nB | drawer excluded\nC | comes with drawer\nA | reference 101\nB | reference 602\nC | reference 454",
+    "claim": "The A version of the desk comes with drawer."
+  },
+  {
+    "split": "test",
+    "family": "desk",
+    "case": 0,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | finish blue\nA | reference 101\nB | drawer excluded\nB | reference 602\nC | comes with drawer\nC | reference 454",
+    "claim": "The A version of the desk comes with drawer."
+  },
+  {
+    "split": "test",
+    "family": "desk",
+    "case": 1,
+    "label": 0,
+    "layout": "mixed",
+    "source": "A | reference 767\nB | reference 341\nC | reference 784\nA | finish blue\nB | comes with drawer\nC | drawer excluded",
+    "claim": "The B version of the desk comes with drawer."
+  },
+  {
+    "split": "test",
+    "family": "desk",
+    "case": 1,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | reference 767\nA | finish blue\nB | reference 341\nB | comes with drawer\nC | reference 784\nC | drawer excluded",
+    "claim": "The B version of the desk comes with drawer."
+  },
+  {
+    "split": "test",
+    "family": "desk",
+    "case": 1,
+    "label": 1,
+    "layout": "mixed",
+    "source": "A | reference 767\nB | reference 341\nC | reference 784\nA | finish blue\nB | comes with drawer\nC | drawer excluded",
+    "claim": "The C version of the desk comes with drawer."
+  },
+  {
+    "split": "test",
+    "family": "desk",
+    "case": 1,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | reference 767\nA | finish blue\nB | reference 341\nB | comes with drawer\nC | reference 784\nC | drawer excluded",
+    "claim": "The C version of the desk comes with drawer."
+  },
+  {
+    "split": "test",
+    "family": "desk",
+    "case": 1,
+    "label": 2,
+    "layout": "mixed",
+    "source": "A | reference 767\nB | reference 341\nC | reference 784\nA | finish blue\nB | comes with drawer\nC | drawer excluded",
+    "claim": "The A version of the desk comes with drawer."
+  },
+  {
+    "split": "test",
+    "family": "desk",
+    "case": 1,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | reference 767\nA | finish blue\nB | reference 341\nB | comes with drawer\nC | reference 784\nC | drawer excluded",
+    "claim": "The A version of the desk comes with drawer."
+  },
+  {
+    "split": "test",
+    "family": "desk",
+    "case": 2,
+    "label": 0,
+    "layout": "mixed",
+    "source": "A | finish blue\nC | comes with drawer\nB | drawer excluded\nA | reference 293\nC | reference 138\nB | reference 932",
+    "claim": "The C version of the desk comes with drawer."
+  },
+  {
+    "split": "test",
+    "family": "desk",
+    "case": 2,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | finish blue\nA | reference 293\nC | comes with drawer\nC | reference 138\nB | drawer excluded\nB | reference 932",
+    "claim": "The C version of the desk comes with drawer."
+  },
+  {
+    "split": "test",
+    "family": "desk",
+    "case": 2,
+    "label": 1,
+    "layout": "mixed",
+    "source": "A | finish blue\nC | comes with drawer\nB | drawer excluded\nA | reference 293\nC | reference 138\nB | reference 932",
+    "claim": "The B version of the desk comes with drawer."
+  },
+  {
+    "split": "test",
+    "family": "desk",
+    "case": 2,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | finish blue\nA | reference 293\nC | comes with drawer\nC | reference 138\nB | drawer excluded\nB | reference 932",
+    "claim": "The B version of the desk comes with drawer."
+  },
+  {
+    "split": "test",
+    "family": "desk",
+    "case": 2,
+    "label": 2,
+    "layout": "mixed",
+    "source": "A | finish blue\nC | comes with drawer\nB | drawer excluded\nA | reference 293\nC | reference 138\nB | reference 932",
+    "claim": "The A version of the desk comes with drawer."
+  },
+  {
+    "split": "test",
+    "family": "desk",
+    "case": 2,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | finish blue\nA | reference 293\nC | comes with drawer\nC | reference 138\nB | drawer excluded\nB | reference 932",
+    "claim": "The A version of the desk comes with drawer."
+  },
+  {
+    "split": "test",
+    "family": "desk",
+    "case": 3,
+    "label": 0,
+    "layout": "mixed",
+    "source": "A | reference 194\nC | reference 738\nB | reference 679\nA | comes with drawer\nC | drawer excluded\nB | finish blue",
+    "claim": "The A version of the desk comes with drawer."
+  },
+  {
+    "split": "test",
+    "family": "desk",
+    "case": 3,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | reference 194\nA | comes with drawer\nC | reference 738\nC | drawer excluded\nB | reference 679\nB | finish blue",
+    "claim": "The A version of the desk comes with drawer."
+  },
+  {
+    "split": "test",
+    "family": "desk",
+    "case": 3,
+    "label": 1,
+    "layout": "mixed",
+    "source": "A | reference 194\nC | reference 738\nB | reference 679\nA | comes with drawer\nC | drawer excluded\nB | finish blue",
+    "claim": "The C version of the desk comes with drawer."
+  },
+  {
+    "split": "test",
+    "family": "desk",
+    "case": 3,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | reference 194\nA | comes with drawer\nC | reference 738\nC | drawer excluded\nB | reference 679\nB | finish blue",
+    "claim": "The C version of the desk comes with drawer."
+  },
+  {
+    "split": "test",
+    "family": "desk",
+    "case": 3,
+    "label": 2,
+    "layout": "mixed",
+    "source": "A | reference 194\nC | reference 738\nB | reference 679\nA | comes with drawer\nC | drawer excluded\nB | finish blue",
+    "claim": "The B version of the desk comes with drawer."
+  },
+  {
+    "split": "test",
+    "family": "desk",
+    "case": 3,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | reference 194\nA | comes with drawer\nC | reference 738\nC | drawer excluded\nB | reference 679\nB | finish blue",
+    "claim": "The B version of the desk comes with drawer."
+  },
+  {
+    "split": "test",
+    "family": "stroller",
+    "case": 0,
+    "label": 0,
+    "layout": "mixed",
+    "source": "A | finish blue\nC | canopy excluded\nB | comes with canopy\nA | reference 679\nC | reference 898\nB | reference 600",
+    "claim": "The B version of the stroller comes with canopy."
+  },
+  {
+    "split": "test",
+    "family": "stroller",
+    "case": 0,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | finish blue\nA | reference 679\nC | canopy excluded\nC | reference 898\nB | comes with canopy\nB | reference 600",
+    "claim": "The B version of the stroller comes with canopy."
+  },
+  {
+    "split": "test",
+    "family": "stroller",
+    "case": 0,
+    "label": 1,
+    "layout": "mixed",
+    "source": "A | finish blue\nC | canopy excluded\nB | comes with canopy\nA | reference 679\nC | reference 898\nB | reference 600",
+    "claim": "The C version of the stroller comes with canopy."
+  },
+  {
+    "split": "test",
+    "family": "stroller",
+    "case": 0,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | finish blue\nA | reference 679\nC | canopy excluded\nC | reference 898\nB | comes with canopy\nB | reference 600",
+    "claim": "The C version of the stroller comes with canopy."
+  },
+  {
+    "split": "test",
+    "family": "stroller",
+    "case": 0,
+    "label": 2,
+    "layout": "mixed",
+    "source": "A | finish blue\nC | canopy excluded\nB | comes with canopy\nA | reference 679\nC | reference 898\nB | reference 600",
+    "claim": "The A version of the stroller comes with canopy."
+  },
+  {
+    "split": "test",
+    "family": "stroller",
+    "case": 0,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | finish blue\nA | reference 679\nC | canopy excluded\nC | reference 898\nB | comes with canopy\nB | reference 600",
+    "claim": "The A version of the stroller comes with canopy."
+  },
+  {
+    "split": "test",
+    "family": "stroller",
+    "case": 1,
+    "label": 0,
+    "layout": "mixed",
+    "source": "A | reference 942\nB | reference 943\nC | reference 386\nA | canopy excluded\nB | comes with canopy\nC | finish blue",
+    "claim": "The B version of the stroller comes with canopy."
+  },
+  {
+    "split": "test",
+    "family": "stroller",
+    "case": 1,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | reference 942\nA | canopy excluded\nB | reference 943\nB | comes with canopy\nC | reference 386\nC | finish blue",
+    "claim": "The B version of the stroller comes with canopy."
+  },
+  {
+    "split": "test",
+    "family": "stroller",
+    "case": 1,
+    "label": 1,
+    "layout": "mixed",
+    "source": "A | reference 942\nB | reference 943\nC | reference 386\nA | canopy excluded\nB | comes with canopy\nC | finish blue",
+    "claim": "The A version of the stroller comes with canopy."
+  },
+  {
+    "split": "test",
+    "family": "stroller",
+    "case": 1,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | reference 942\nA | canopy excluded\nB | reference 943\nB | comes with canopy\nC | reference 386\nC | finish blue",
+    "claim": "The A version of the stroller comes with canopy."
+  },
+  {
+    "split": "test",
+    "family": "stroller",
+    "case": 1,
+    "label": 2,
+    "layout": "mixed",
+    "source": "A | reference 942\nB | reference 943\nC | reference 386\nA | canopy excluded\nB | comes with canopy\nC | finish blue",
+    "claim": "The C version of the stroller comes with canopy."
+  },
+  {
+    "split": "test",
+    "family": "stroller",
+    "case": 1,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | reference 942\nA | canopy excluded\nB | reference 943\nB | comes with canopy\nC | reference 386\nC | finish blue",
+    "claim": "The C version of the stroller comes with canopy."
+  },
+  {
+    "split": "test",
+    "family": "stroller",
+    "case": 2,
+    "label": 0,
+    "layout": "mixed",
+    "source": "A | canopy excluded\nC | finish blue\nB | comes with canopy\nA | reference 515\nC | reference 662\nB | reference 409",
+    "claim": "The B version of the stroller comes with canopy."
+  },
+  {
+    "split": "test",
+    "family": "stroller",
+    "case": 2,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | canopy excluded\nA | reference 515\nC | finish blue\nC | reference 662\nB | comes with canopy\nB | reference 409",
+    "claim": "The B version of the stroller comes with canopy."
+  },
+  {
+    "split": "test",
+    "family": "stroller",
+    "case": 2,
+    "label": 1,
+    "layout": "mixed",
+    "source": "A | canopy excluded\nC | finish blue\nB | comes with canopy\nA | reference 515\nC | reference 662\nB | reference 409",
+    "claim": "The A version of the stroller comes with canopy."
+  },
+  {
+    "split": "test",
+    "family": "stroller",
+    "case": 2,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | canopy excluded\nA | reference 515\nC | finish blue\nC | reference 662\nB | comes with canopy\nB | reference 409",
+    "claim": "The A version of the stroller comes with canopy."
+  },
+  {
+    "split": "test",
+    "family": "stroller",
+    "case": 2,
+    "label": 2,
+    "layout": "mixed",
+    "source": "A | canopy excluded\nC | finish blue\nB | comes with canopy\nA | reference 515\nC | reference 662\nB | reference 409",
+    "claim": "The C version of the stroller comes with canopy."
+  },
+  {
+    "split": "test",
+    "family": "stroller",
+    "case": 2,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | canopy excluded\nA | reference 515\nC | finish blue\nC | reference 662\nB | comes with canopy\nB | reference 409",
+    "claim": "The C version of the stroller comes with canopy."
+  },
+  {
+    "split": "test",
+    "family": "stroller",
+    "case": 3,
+    "label": 0,
+    "layout": "mixed",
+    "source": "A | reference 903\nB | reference 264\nC | reference 374\nA | comes with canopy\nB | canopy excluded\nC | finish blue",
+    "claim": "The A version of the stroller comes with canopy."
+  },
+  {
+    "split": "test",
+    "family": "stroller",
+    "case": 3,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | reference 903\nA | comes with canopy\nB | reference 264\nB | canopy excluded\nC | reference 374\nC | finish blue",
+    "claim": "The A version of the stroller comes with canopy."
+  },
+  {
+    "split": "test",
+    "family": "stroller",
+    "case": 3,
+    "label": 1,
+    "layout": "mixed",
+    "source": "A | reference 903\nB | reference 264\nC | reference 374\nA | comes with canopy\nB | canopy excluded\nC | finish blue",
+    "claim": "The B version of the stroller comes with canopy."
+  },
+  {
+    "split": "test",
+    "family": "stroller",
+    "case": 3,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | reference 903\nA | comes with canopy\nB | reference 264\nB | canopy excluded\nC | reference 374\nC | finish blue",
+    "claim": "The B version of the stroller comes with canopy."
+  },
+  {
+    "split": "test",
+    "family": "stroller",
+    "case": 3,
+    "label": 2,
+    "layout": "mixed",
+    "source": "A | reference 903\nB | reference 264\nC | reference 374\nA | comes with canopy\nB | canopy excluded\nC | finish blue",
+    "claim": "The C version of the stroller comes with canopy."
+  },
+  {
+    "split": "test",
+    "family": "stroller",
+    "case": 3,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | reference 903\nA | comes with canopy\nB | reference 264\nB | canopy excluded\nC | reference 374\nC | finish blue",
+    "claim": "The C version of the stroller comes with canopy."
+  },
+  {
+    "split": "test",
+    "family": "suitcase",
+    "case": 0,
+    "label": 0,
+    "layout": "mixed",
+    "source": "C | lock excluded\nA | finish blue\nB | comes with lock\nC | reference 814\nA | reference 750\nB | reference 874",
+    "claim": "The B version of the suitcase comes with lock."
+  },
+  {
+    "split": "test",
+    "family": "suitcase",
+    "case": 0,
+    "label": 0,
+    "layout": "grouped",
+    "source": "C | lock excluded\nC | reference 814\nA | finish blue\nA | reference 750\nB | comes with lock\nB | reference 874",
+    "claim": "The B version of the suitcase comes with lock."
+  },
+  {
+    "split": "test",
+    "family": "suitcase",
+    "case": 0,
+    "label": 1,
+    "layout": "mixed",
+    "source": "C | lock excluded\nA | finish blue\nB | comes with lock\nC | reference 814\nA | reference 750\nB | reference 874",
+    "claim": "The C version of the suitcase comes with lock."
+  },
+  {
+    "split": "test",
+    "family": "suitcase",
+    "case": 0,
+    "label": 1,
+    "layout": "grouped",
+    "source": "C | lock excluded\nC | reference 814\nA | finish blue\nA | reference 750\nB | comes with lock\nB | reference 874",
+    "claim": "The C version of the suitcase comes with lock."
+  },
+  {
+    "split": "test",
+    "family": "suitcase",
+    "case": 0,
+    "label": 2,
+    "layout": "mixed",
+    "source": "C | lock excluded\nA | finish blue\nB | comes with lock\nC | reference 814\nA | reference 750\nB | reference 874",
+    "claim": "The A version of the suitcase comes with lock."
+  },
+  {
+    "split": "test",
+    "family": "suitcase",
+    "case": 0,
+    "label": 2,
+    "layout": "grouped",
+    "source": "C | lock excluded\nC | reference 814\nA | finish blue\nA | reference 750\nB | comes with lock\nB | reference 874",
+    "claim": "The A version of the suitcase comes with lock."
+  },
+  {
+    "split": "test",
+    "family": "suitcase",
+    "case": 1,
+    "label": 0,
+    "layout": "mixed",
+    "source": "A | reference 346\nC | reference 926\nB | reference 754\nA | finish blue\nC | comes with lock\nB | lock excluded",
+    "claim": "The C version of the suitcase comes with lock."
+  },
+  {
+    "split": "test",
+    "family": "suitcase",
+    "case": 1,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | reference 346\nA | finish blue\nC | reference 926\nC | comes with lock\nB | reference 754\nB | lock excluded",
+    "claim": "The C version of the suitcase comes with lock."
+  },
+  {
+    "split": "test",
+    "family": "suitcase",
+    "case": 1,
+    "label": 1,
+    "layout": "mixed",
+    "source": "A | reference 346\nC | reference 926\nB | reference 754\nA | finish blue\nC | comes with lock\nB | lock excluded",
+    "claim": "The B version of the suitcase comes with lock."
+  },
+  {
+    "split": "test",
+    "family": "suitcase",
+    "case": 1,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | reference 346\nA | finish blue\nC | reference 926\nC | comes with lock\nB | reference 754\nB | lock excluded",
+    "claim": "The B version of the suitcase comes with lock."
+  },
+  {
+    "split": "test",
+    "family": "suitcase",
+    "case": 1,
+    "label": 2,
+    "layout": "mixed",
+    "source": "A | reference 346\nC | reference 926\nB | reference 754\nA | finish blue\nC | comes with lock\nB | lock excluded",
+    "claim": "The A version of the suitcase comes with lock."
+  },
+  {
+    "split": "test",
+    "family": "suitcase",
+    "case": 1,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | reference 346\nA | finish blue\nC | reference 926\nC | comes with lock\nB | reference 754\nB | lock excluded",
+    "claim": "The A version of the suitcase comes with lock."
+  },
+  {
+    "split": "test",
+    "family": "suitcase",
+    "case": 2,
+    "label": 0,
+    "layout": "mixed",
+    "source": "B | lock excluded\nA | finish blue\nC | comes with lock\nB | reference 460\nA | reference 745\nC | reference 847",
+    "claim": "The C version of the suitcase comes with lock."
+  },
+  {
+    "split": "test",
+    "family": "suitcase",
+    "case": 2,
+    "label": 0,
+    "layout": "grouped",
+    "source": "B | lock excluded\nB | reference 460\nA | finish blue\nA | reference 745\nC | comes with lock\nC | reference 847",
+    "claim": "The C version of the suitcase comes with lock."
+  },
+  {
+    "split": "test",
+    "family": "suitcase",
+    "case": 2,
+    "label": 1,
+    "layout": "mixed",
+    "source": "B | lock excluded\nA | finish blue\nC | comes with lock\nB | reference 460\nA | reference 745\nC | reference 847",
+    "claim": "The B version of the suitcase comes with lock."
+  },
+  {
+    "split": "test",
+    "family": "suitcase",
+    "case": 2,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | lock excluded\nB | reference 460\nA | finish blue\nA | reference 745\nC | comes with lock\nC | reference 847",
+    "claim": "The B version of the suitcase comes with lock."
+  },
+  {
+    "split": "test",
+    "family": "suitcase",
+    "case": 2,
+    "label": 2,
+    "layout": "mixed",
+    "source": "B | lock excluded\nA | finish blue\nC | comes with lock\nB | reference 460\nA | reference 745\nC | reference 847",
+    "claim": "The A version of the suitcase comes with lock."
+  },
+  {
+    "split": "test",
+    "family": "suitcase",
+    "case": 2,
+    "label": 2,
+    "layout": "grouped",
+    "source": "B | lock excluded\nB | reference 460\nA | finish blue\nA | reference 745\nC | comes with lock\nC | reference 847",
+    "claim": "The A version of the suitcase comes with lock."
+  },
+  {
+    "split": "test",
+    "family": "suitcase",
+    "case": 3,
+    "label": 0,
+    "layout": "mixed",
+    "source": "C | reference 486\nA | reference 839\nB | reference 296\nC | lock excluded\nA | comes with lock\nB | finish blue",
+    "claim": "The A version of the suitcase comes with lock."
+  },
+  {
+    "split": "test",
+    "family": "suitcase",
+    "case": 3,
+    "label": 0,
+    "layout": "grouped",
+    "source": "C | reference 486\nC | lock excluded\nA | reference 839\nA | comes with lock\nB | reference 296\nB | finish blue",
+    "claim": "The A version of the suitcase comes with lock."
+  },
+  {
+    "split": "test",
+    "family": "suitcase",
+    "case": 3,
+    "label": 1,
+    "layout": "mixed",
+    "source": "C | reference 486\nA | reference 839\nB | reference 296\nC | lock excluded\nA | comes with lock\nB | finish blue",
+    "claim": "The C version of the suitcase comes with lock."
+  },
+  {
+    "split": "test",
+    "family": "suitcase",
+    "case": 3,
+    "label": 1,
+    "layout": "grouped",
+    "source": "C | reference 486\nC | lock excluded\nA | reference 839\nA | comes with lock\nB | reference 296\nB | finish blue",
+    "claim": "The C version of the suitcase comes with lock."
+  },
+  {
+    "split": "test",
+    "family": "suitcase",
+    "case": 3,
+    "label": 2,
+    "layout": "mixed",
+    "source": "C | reference 486\nA | reference 839\nB | reference 296\nC | lock excluded\nA | comes with lock\nB | finish blue",
+    "claim": "The B version of the suitcase comes with lock."
+  },
+  {
+    "split": "test",
+    "family": "suitcase",
+    "case": 3,
+    "label": 2,
+    "layout": "grouped",
+    "source": "C | reference 486\nC | lock excluded\nA | reference 839\nA | comes with lock\nB | reference 296\nB | finish blue",
+    "claim": "The B version of the suitcase comes with lock."
+  },
+  {
+    "split": "test",
+    "family": "tripod",
+    "case": 0,
+    "label": 0,
+    "layout": "mixed",
+    "source": "A | finish blue\nC | level excluded\nB | comes with level\nA | reference 253\nC | reference 205\nB | reference 717",
+    "claim": "The B version of the tripod comes with level."
+  },
+  {
+    "split": "test",
+    "family": "tripod",
+    "case": 0,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | finish blue\nA | reference 253\nC | level excluded\nC | reference 205\nB | comes with level\nB | reference 717",
+    "claim": "The B version of the tripod comes with level."
+  },
+  {
+    "split": "test",
+    "family": "tripod",
+    "case": 0,
+    "label": 1,
+    "layout": "mixed",
+    "source": "A | finish blue\nC | level excluded\nB | comes with level\nA | reference 253\nC | reference 205\nB | reference 717",
+    "claim": "The C version of the tripod comes with level."
+  },
+  {
+    "split": "test",
+    "family": "tripod",
+    "case": 0,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | finish blue\nA | reference 253\nC | level excluded\nC | reference 205\nB | comes with level\nB | reference 717",
+    "claim": "The C version of the tripod comes with level."
+  },
+  {
+    "split": "test",
+    "family": "tripod",
+    "case": 0,
+    "label": 2,
+    "layout": "mixed",
+    "source": "A | finish blue\nC | level excluded\nB | comes with level\nA | reference 253\nC | reference 205\nB | reference 717",
+    "claim": "The A version of the tripod comes with level."
+  },
+  {
+    "split": "test",
+    "family": "tripod",
+    "case": 0,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | finish blue\nA | reference 253\nC | level excluded\nC | reference 205\nB | comes with level\nB | reference 717",
+    "claim": "The A version of the tripod comes with level."
+  },
+  {
+    "split": "test",
+    "family": "tripod",
+    "case": 1,
+    "label": 0,
+    "layout": "mixed",
+    "source": "C | reference 487\nA | reference 577\nB | reference 846\nC | level excluded\nA | comes with level\nB | finish blue",
+    "claim": "The A version of the tripod comes with level."
+  },
+  {
+    "split": "test",
+    "family": "tripod",
+    "case": 1,
+    "label": 0,
+    "layout": "grouped",
+    "source": "C | reference 487\nC | level excluded\nA | reference 577\nA | comes with level\nB | reference 846\nB | finish blue",
+    "claim": "The A version of the tripod comes with level."
+  },
+  {
+    "split": "test",
+    "family": "tripod",
+    "case": 1,
+    "label": 1,
+    "layout": "mixed",
+    "source": "C | reference 487\nA | reference 577\nB | reference 846\nC | level excluded\nA | comes with level\nB | finish blue",
+    "claim": "The C version of the tripod comes with level."
+  },
+  {
+    "split": "test",
+    "family": "tripod",
+    "case": 1,
+    "label": 1,
+    "layout": "grouped",
+    "source": "C | reference 487\nC | level excluded\nA | reference 577\nA | comes with level\nB | reference 846\nB | finish blue",
+    "claim": "The C version of the tripod comes with level."
+  },
+  {
+    "split": "test",
+    "family": "tripod",
+    "case": 1,
+    "label": 2,
+    "layout": "mixed",
+    "source": "C | reference 487\nA | reference 577\nB | reference 846\nC | level excluded\nA | comes with level\nB | finish blue",
+    "claim": "The B version of the tripod comes with level."
+  },
+  {
+    "split": "test",
+    "family": "tripod",
+    "case": 1,
+    "label": 2,
+    "layout": "grouped",
+    "source": "C | reference 487\nC | level excluded\nA | reference 577\nA | comes with level\nB | reference 846\nB | finish blue",
+    "claim": "The B version of the tripod comes with level."
+  },
+  {
+    "split": "test",
+    "family": "tripod",
+    "case": 2,
+    "label": 0,
+    "layout": "mixed",
+    "source": "A | level excluded\nC | finish blue\nB | comes with level\nA | reference 642\nC | reference 408\nB | reference 853",
+    "claim": "The B version of the tripod comes with level."
+  },
+  {
+    "split": "test",
+    "family": "tripod",
+    "case": 2,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | level excluded\nA | reference 642\nC | finish blue\nC | reference 408\nB | comes with level\nB | reference 853",
+    "claim": "The B version of the tripod comes with level."
+  },
+  {
+    "split": "test",
+    "family": "tripod",
+    "case": 2,
+    "label": 1,
+    "layout": "mixed",
+    "source": "A | level excluded\nC | finish blue\nB | comes with level\nA | reference 642\nC | reference 408\nB | reference 853",
+    "claim": "The A version of the tripod comes with level."
+  },
+  {
+    "split": "test",
+    "family": "tripod",
+    "case": 2,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | level excluded\nA | reference 642\nC | finish blue\nC | reference 408\nB | comes with level\nB | reference 853",
+    "claim": "The A version of the tripod comes with level."
+  },
+  {
+    "split": "test",
+    "family": "tripod",
+    "case": 2,
+    "label": 2,
+    "layout": "mixed",
+    "source": "A | level excluded\nC | finish blue\nB | comes with level\nA | reference 642\nC | reference 408\nB | reference 853",
+    "claim": "The C version of the tripod comes with level."
+  },
+  {
+    "split": "test",
+    "family": "tripod",
+    "case": 2,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | level excluded\nA | reference 642\nC | finish blue\nC | reference 408\nB | comes with level\nB | reference 853",
+    "claim": "The C version of the tripod comes with level."
+  },
+  {
+    "split": "test",
+    "family": "tripod",
+    "case": 3,
+    "label": 0,
+    "layout": "mixed",
+    "source": "B | reference 691\nA | reference 108\nC | reference 773\nB | level excluded\nA | comes with level\nC | finish blue",
+    "claim": "The A version of the tripod comes with level."
+  },
+  {
+    "split": "test",
+    "family": "tripod",
+    "case": 3,
+    "label": 0,
+    "layout": "grouped",
+    "source": "B | reference 691\nB | level excluded\nA | reference 108\nA | comes with level\nC | reference 773\nC | finish blue",
+    "claim": "The A version of the tripod comes with level."
+  },
+  {
+    "split": "test",
+    "family": "tripod",
+    "case": 3,
+    "label": 1,
+    "layout": "mixed",
+    "source": "B | reference 691\nA | reference 108\nC | reference 773\nB | level excluded\nA | comes with level\nC | finish blue",
+    "claim": "The B version of the tripod comes with level."
+  },
+  {
+    "split": "test",
+    "family": "tripod",
+    "case": 3,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | reference 691\nB | level excluded\nA | reference 108\nA | comes with level\nC | reference 773\nC | finish blue",
+    "claim": "The B version of the tripod comes with level."
+  },
+  {
+    "split": "test",
+    "family": "tripod",
+    "case": 3,
+    "label": 2,
+    "layout": "mixed",
+    "source": "B | reference 691\nA | reference 108\nC | reference 773\nB | level excluded\nA | comes with level\nC | finish blue",
+    "claim": "The C version of the tripod comes with level."
+  },
+  {
+    "split": "test",
+    "family": "tripod",
+    "case": 3,
+    "label": 2,
+    "layout": "grouped",
+    "source": "B | reference 691\nB | level excluded\nA | reference 108\nA | comes with level\nC | reference 773\nC | finish blue",
+    "claim": "The C version of the tripod comes with level."
+  },
+  {
+    "split": "test",
+    "family": "helmet",
+    "case": 0,
+    "label": 0,
+    "layout": "mixed",
+    "source": "A | comes with visor\nB | finish blue\nC | visor excluded\nA | reference 816\nB | reference 320\nC | reference 954",
+    "claim": "The A version of the helmet comes with visor."
+  },
+  {
+    "split": "test",
+    "family": "helmet",
+    "case": 0,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | comes with visor\nA | reference 816\nB | finish blue\nB | reference 320\nC | visor excluded\nC | reference 954",
+    "claim": "The A version of the helmet comes with visor."
+  },
+  {
+    "split": "test",
+    "family": "helmet",
+    "case": 0,
+    "label": 1,
+    "layout": "mixed",
+    "source": "A | comes with visor\nB | finish blue\nC | visor excluded\nA | reference 816\nB | reference 320\nC | reference 954",
+    "claim": "The C version of the helmet comes with visor."
+  },
+  {
+    "split": "test",
+    "family": "helmet",
+    "case": 0,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | comes with visor\nA | reference 816\nB | finish blue\nB | reference 320\nC | visor excluded\nC | reference 954",
+    "claim": "The C version of the helmet comes with visor."
+  },
+  {
+    "split": "test",
+    "family": "helmet",
+    "case": 0,
+    "label": 2,
+    "layout": "mixed",
+    "source": "A | comes with visor\nB | finish blue\nC | visor excluded\nA | reference 816\nB | reference 320\nC | reference 954",
+    "claim": "The B version of the helmet comes with visor."
+  },
+  {
+    "split": "test",
+    "family": "helmet",
+    "case": 0,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | comes with visor\nA | reference 816\nB | finish blue\nB | reference 320\nC | visor excluded\nC | reference 954",
+    "claim": "The B version of the helmet comes with visor."
+  },
+  {
+    "split": "test",
+    "family": "helmet",
+    "case": 1,
+    "label": 0,
+    "layout": "mixed",
+    "source": "B | reference 213\nA | reference 205\nC | reference 905\nB | visor excluded\nA | finish blue\nC | comes with visor",
+    "claim": "The C version of the helmet comes with visor."
+  },
+  {
+    "split": "test",
+    "family": "helmet",
+    "case": 1,
+    "label": 0,
+    "layout": "grouped",
+    "source": "B | reference 213\nB | visor excluded\nA | reference 205\nA | finish blue\nC | reference 905\nC | comes with visor",
+    "claim": "The C version of the helmet comes with visor."
+  },
+  {
+    "split": "test",
+    "family": "helmet",
+    "case": 1,
+    "label": 1,
+    "layout": "mixed",
+    "source": "B | reference 213\nA | reference 205\nC | reference 905\nB | visor excluded\nA | finish blue\nC | comes with visor",
+    "claim": "The B version of the helmet comes with visor."
+  },
+  {
+    "split": "test",
+    "family": "helmet",
+    "case": 1,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | reference 213\nB | visor excluded\nA | reference 205\nA | finish blue\nC | reference 905\nC | comes with visor",
+    "claim": "The B version of the helmet comes with visor."
+  },
+  {
+    "split": "test",
+    "family": "helmet",
+    "case": 1,
+    "label": 2,
+    "layout": "mixed",
+    "source": "B | reference 213\nA | reference 205\nC | reference 905\nB | visor excluded\nA | finish blue\nC | comes with visor",
+    "claim": "The A version of the helmet comes with visor."
+  },
+  {
+    "split": "test",
+    "family": "helmet",
+    "case": 1,
+    "label": 2,
+    "layout": "grouped",
+    "source": "B | reference 213\nB | visor excluded\nA | reference 205\nA | finish blue\nC | reference 905\nC | comes with visor",
+    "claim": "The A version of the helmet comes with visor."
+  },
+  {
+    "split": "test",
+    "family": "helmet",
+    "case": 2,
+    "label": 0,
+    "layout": "mixed",
+    "source": "C | visor excluded\nB | finish blue\nA | comes with visor\nC | reference 379\nB | reference 952\nA | reference 889",
+    "claim": "The A version of the helmet comes with visor."
+  },
+  {
+    "split": "test",
+    "family": "helmet",
+    "case": 2,
+    "label": 0,
+    "layout": "grouped",
+    "source": "C | visor excluded\nC | reference 379\nB | finish blue\nB | reference 952\nA | comes with visor\nA | reference 889",
+    "claim": "The A version of the helmet comes with visor."
+  },
+  {
+    "split": "test",
+    "family": "helmet",
+    "case": 2,
+    "label": 1,
+    "layout": "mixed",
+    "source": "C | visor excluded\nB | finish blue\nA | comes with visor\nC | reference 379\nB | reference 952\nA | reference 889",
+    "claim": "The C version of the helmet comes with visor."
+  },
+  {
+    "split": "test",
+    "family": "helmet",
+    "case": 2,
+    "label": 1,
+    "layout": "grouped",
+    "source": "C | visor excluded\nC | reference 379\nB | finish blue\nB | reference 952\nA | comes with visor\nA | reference 889",
+    "claim": "The C version of the helmet comes with visor."
+  },
+  {
+    "split": "test",
+    "family": "helmet",
+    "case": 2,
+    "label": 2,
+    "layout": "mixed",
+    "source": "C | visor excluded\nB | finish blue\nA | comes with visor\nC | reference 379\nB | reference 952\nA | reference 889",
+    "claim": "The B version of the helmet comes with visor."
+  },
+  {
+    "split": "test",
+    "family": "helmet",
+    "case": 2,
+    "label": 2,
+    "layout": "grouped",
+    "source": "C | visor excluded\nC | reference 379\nB | finish blue\nB | reference 952\nA | comes with visor\nA | reference 889",
+    "claim": "The B version of the helmet comes with visor."
+  },
+  {
+    "split": "test",
+    "family": "helmet",
+    "case": 3,
+    "label": 0,
+    "layout": "mixed",
+    "source": "C | reference 355\nA | reference 589\nB | reference 766\nC | finish blue\nA | comes with visor\nB | visor excluded",
+    "claim": "The A version of the helmet comes with visor."
+  },
+  {
+    "split": "test",
+    "family": "helmet",
+    "case": 3,
+    "label": 0,
+    "layout": "grouped",
+    "source": "C | reference 355\nC | finish blue\nA | reference 589\nA | comes with visor\nB | reference 766\nB | visor excluded",
+    "claim": "The A version of the helmet comes with visor."
+  },
+  {
+    "split": "test",
+    "family": "helmet",
+    "case": 3,
+    "label": 1,
+    "layout": "mixed",
+    "source": "C | reference 355\nA | reference 589\nB | reference 766\nC | finish blue\nA | comes with visor\nB | visor excluded",
+    "claim": "The B version of the helmet comes with visor."
+  },
+  {
+    "split": "test",
+    "family": "helmet",
+    "case": 3,
+    "label": 1,
+    "layout": "grouped",
+    "source": "C | reference 355\nC | finish blue\nA | reference 589\nA | comes with visor\nB | reference 766\nB | visor excluded",
+    "claim": "The B version of the helmet comes with visor."
+  },
+  {
+    "split": "test",
+    "family": "helmet",
+    "case": 3,
+    "label": 2,
+    "layout": "mixed",
+    "source": "C | reference 355\nA | reference 589\nB | reference 766\nC | finish blue\nA | comes with visor\nB | visor excluded",
+    "claim": "The C version of the helmet comes with visor."
+  },
+  {
+    "split": "test",
+    "family": "helmet",
+    "case": 3,
+    "label": 2,
+    "layout": "grouped",
+    "source": "C | reference 355\nC | finish blue\nA | reference 589\nA | comes with visor\nB | reference 766\nB | visor excluded",
+    "claim": "The C version of the helmet comes with visor."
+  },
+  {
+    "split": "paired",
+    "family": "phone",
+    "case": 0,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | color blue\nA | reference 365\nC | no charger\nC | reference 597\nB | charger included\nB | reference 623",
+    "claim": "phone B includes charger."
+  },
+  {
+    "split": "paired",
+    "family": "phone",
+    "case": 0,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | color blue\nA | reference 365\nC | no charger\nC | reference 597\nB | charger included\nB | reference 623",
+    "claim": "phone C includes charger."
+  },
+  {
+    "split": "paired",
+    "family": "phone",
+    "case": 0,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | color blue\nA | reference 365\nC | no charger\nC | reference 597\nB | charger included\nB | reference 623",
+    "claim": "phone A includes charger."
+  },
+  {
+    "split": "paired",
+    "family": "phone",
+    "case": 1,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | reference 220\nA | charger included\nC | reference 879\nC | no charger\nB | reference 607\nB | color blue",
+    "claim": "phone A includes charger."
+  },
+  {
+    "split": "paired",
+    "family": "phone",
+    "case": 1,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | reference 220\nA | charger included\nC | reference 879\nC | no charger\nB | reference 607\nB | color blue",
+    "claim": "phone C includes charger."
+  },
+  {
+    "split": "paired",
+    "family": "phone",
+    "case": 1,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | reference 220\nA | charger included\nC | reference 879\nC | no charger\nB | reference 607\nB | color blue",
+    "claim": "phone B includes charger."
+  },
+  {
+    "split": "paired",
+    "family": "phone",
+    "case": 2,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | charger included\nA | reference 469\nB | color blue\nB | reference 955\nC | no charger\nC | reference 273",
+    "claim": "phone A includes charger."
+  },
+  {
+    "split": "paired",
+    "family": "phone",
+    "case": 2,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | charger included\nA | reference 469\nB | color blue\nB | reference 955\nC | no charger\nC | reference 273",
+    "claim": "phone C includes charger."
+  },
+  {
+    "split": "paired",
+    "family": "phone",
+    "case": 2,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | charger included\nA | reference 469\nB | color blue\nB | reference 955\nC | no charger\nC | reference 273",
+    "claim": "phone B includes charger."
+  },
+  {
+    "split": "paired",
+    "family": "phone",
+    "case": 3,
+    "label": 0,
+    "layout": "grouped",
+    "source": "B | reference 585\nB | color blue\nA | reference 718\nA | charger included\nC | reference 740\nC | no charger",
+    "claim": "phone A includes charger."
+  },
+  {
+    "split": "paired",
+    "family": "phone",
+    "case": 3,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | reference 585\nB | color blue\nA | reference 718\nA | charger included\nC | reference 740\nC | no charger",
+    "claim": "phone C includes charger."
+  },
+  {
+    "split": "paired",
+    "family": "phone",
+    "case": 3,
+    "label": 2,
+    "layout": "grouped",
+    "source": "B | reference 585\nB | color blue\nA | reference 718\nA | charger included\nC | reference 740\nC | no charger",
+    "claim": "phone B includes charger."
+  },
+  {
+    "split": "paired",
+    "family": "watch",
+    "case": 0,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | timer included\nA | reference 889\nC | color blue\nC | reference 822\nB | no timer\nB | reference 278",
+    "claim": "watch A includes timer."
+  },
+  {
+    "split": "paired",
+    "family": "watch",
+    "case": 0,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | timer included\nA | reference 889\nC | color blue\nC | reference 822\nB | no timer\nB | reference 278",
+    "claim": "watch B includes timer."
+  },
+  {
+    "split": "paired",
+    "family": "watch",
+    "case": 0,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | timer included\nA | reference 889\nC | color blue\nC | reference 822\nB | no timer\nB | reference 278",
+    "claim": "watch C includes timer."
+  },
+  {
+    "split": "paired",
+    "family": "watch",
+    "case": 1,
+    "label": 0,
+    "layout": "grouped",
+    "source": "B | reference 149\nB | color blue\nA | reference 578\nA | no timer\nC | reference 779\nC | timer included",
+    "claim": "watch C includes timer."
+  },
+  {
+    "split": "paired",
+    "family": "watch",
+    "case": 1,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | reference 149\nB | color blue\nA | reference 578\nA | no timer\nC | reference 779\nC | timer included",
+    "claim": "watch A includes timer."
+  },
+  {
+    "split": "paired",
+    "family": "watch",
+    "case": 1,
+    "label": 2,
+    "layout": "grouped",
+    "source": "B | reference 149\nB | color blue\nA | reference 578\nA | no timer\nC | reference 779\nC | timer included",
+    "claim": "watch B includes timer."
+  },
+  {
+    "split": "paired",
+    "family": "watch",
+    "case": 2,
+    "label": 0,
+    "layout": "grouped",
+    "source": "B | no timer\nB | reference 829\nA | timer included\nA | reference 667\nC | color blue\nC | reference 776",
+    "claim": "watch A includes timer."
+  },
+  {
+    "split": "paired",
+    "family": "watch",
+    "case": 2,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | no timer\nB | reference 829\nA | timer included\nA | reference 667\nC | color blue\nC | reference 776",
+    "claim": "watch B includes timer."
+  },
+  {
+    "split": "paired",
+    "family": "watch",
+    "case": 2,
+    "label": 2,
+    "layout": "grouped",
+    "source": "B | no timer\nB | reference 829\nA | timer included\nA | reference 667\nC | color blue\nC | reference 776",
+    "claim": "watch C includes timer."
+  },
+  {
+    "split": "paired",
+    "family": "watch",
+    "case": 3,
+    "label": 0,
+    "layout": "grouped",
+    "source": "B | reference 179\nB | no timer\nA | reference 805\nA | color blue\nC | reference 717\nC | timer included",
+    "claim": "watch C includes timer."
+  },
+  {
+    "split": "paired",
+    "family": "watch",
+    "case": 3,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | reference 179\nB | no timer\nA | reference 805\nA | color blue\nC | reference 717\nC | timer included",
+    "claim": "watch B includes timer."
+  },
+  {
+    "split": "paired",
+    "family": "watch",
+    "case": 3,
+    "label": 2,
+    "layout": "grouped",
+    "source": "B | reference 179\nB | no timer\nA | reference 805\nA | color blue\nC | reference 717\nC | timer included",
+    "claim": "watch A includes timer."
+  },
+  {
+    "split": "paired",
+    "family": "radio",
+    "case": 0,
+    "label": 0,
+    "layout": "grouped",
+    "source": "C | no antenna\nC | reference 980\nA | antenna included\nA | reference 246\nB | color blue\nB | reference 732",
+    "claim": "radio A includes antenna."
+  },
+  {
+    "split": "paired",
+    "family": "radio",
+    "case": 0,
+    "label": 1,
+    "layout": "grouped",
+    "source": "C | no antenna\nC | reference 980\nA | antenna included\nA | reference 246\nB | color blue\nB | reference 732",
+    "claim": "radio C includes antenna."
+  },
+  {
+    "split": "paired",
+    "family": "radio",
+    "case": 0,
+    "label": 2,
+    "layout": "grouped",
+    "source": "C | no antenna\nC | reference 980\nA | antenna included\nA | reference 246\nB | color blue\nB | reference 732",
+    "claim": "radio B includes antenna."
+  },
+  {
+    "split": "paired",
+    "family": "radio",
+    "case": 1,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | reference 103\nA | antenna included\nC | reference 389\nC | color blue\nB | reference 898\nB | no antenna",
+    "claim": "radio A includes antenna."
+  },
+  {
+    "split": "paired",
+    "family": "radio",
+    "case": 1,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | reference 103\nA | antenna included\nC | reference 389\nC | color blue\nB | reference 898\nB | no antenna",
+    "claim": "radio B includes antenna."
+  },
+  {
+    "split": "paired",
+    "family": "radio",
+    "case": 1,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | reference 103\nA | antenna included\nC | reference 389\nC | color blue\nB | reference 898\nB | no antenna",
+    "claim": "radio C includes antenna."
+  },
+  {
+    "split": "paired",
+    "family": "radio",
+    "case": 2,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | color blue\nA | reference 994\nB | antenna included\nB | reference 302\nC | no antenna\nC | reference 300",
+    "claim": "radio B includes antenna."
+  },
+  {
+    "split": "paired",
+    "family": "radio",
+    "case": 2,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | color blue\nA | reference 994\nB | antenna included\nB | reference 302\nC | no antenna\nC | reference 300",
+    "claim": "radio C includes antenna."
+  },
+  {
+    "split": "paired",
+    "family": "radio",
+    "case": 2,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | color blue\nA | reference 994\nB | antenna included\nB | reference 302\nC | no antenna\nC | reference 300",
+    "claim": "radio A includes antenna."
+  },
+  {
+    "split": "paired",
+    "family": "radio",
+    "case": 3,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | reference 714\nA | antenna included\nB | reference 317\nB | color blue\nC | reference 129\nC | no antenna",
+    "claim": "radio A includes antenna."
+  },
+  {
+    "split": "paired",
+    "family": "radio",
+    "case": 3,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | reference 714\nA | antenna included\nB | reference 317\nB | color blue\nC | reference 129\nC | no antenna",
+    "claim": "radio C includes antenna."
+  },
+  {
+    "split": "paired",
+    "family": "radio",
+    "case": 3,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | reference 714\nA | antenna included\nB | reference 317\nB | color blue\nC | reference 129\nC | no antenna",
+    "claim": "radio B includes antenna."
+  },
+  {
+    "split": "paired",
+    "family": "tablet",
+    "case": 0,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | color blue\nA | reference 101\nB | no stylus\nB | reference 602\nC | stylus included\nC | reference 454",
+    "claim": "tablet C includes stylus."
+  },
+  {
+    "split": "paired",
+    "family": "tablet",
+    "case": 0,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | color blue\nA | reference 101\nB | no stylus\nB | reference 602\nC | stylus included\nC | reference 454",
+    "claim": "tablet B includes stylus."
+  },
+  {
+    "split": "paired",
+    "family": "tablet",
+    "case": 0,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | color blue\nA | reference 101\nB | no stylus\nB | reference 602\nC | stylus included\nC | reference 454",
+    "claim": "tablet A includes stylus."
+  },
+  {
+    "split": "paired",
+    "family": "tablet",
+    "case": 1,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | reference 767\nA | color blue\nB | reference 341\nB | stylus included\nC | reference 784\nC | no stylus",
+    "claim": "tablet B includes stylus."
+  },
+  {
+    "split": "paired",
+    "family": "tablet",
+    "case": 1,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | reference 767\nA | color blue\nB | reference 341\nB | stylus included\nC | reference 784\nC | no stylus",
+    "claim": "tablet C includes stylus."
+  },
+  {
+    "split": "paired",
+    "family": "tablet",
+    "case": 1,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | reference 767\nA | color blue\nB | reference 341\nB | stylus included\nC | reference 784\nC | no stylus",
+    "claim": "tablet A includes stylus."
+  },
+  {
+    "split": "paired",
+    "family": "tablet",
+    "case": 2,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | color blue\nA | reference 293\nC | stylus included\nC | reference 138\nB | no stylus\nB | reference 932",
+    "claim": "tablet C includes stylus."
+  },
+  {
+    "split": "paired",
+    "family": "tablet",
+    "case": 2,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | color blue\nA | reference 293\nC | stylus included\nC | reference 138\nB | no stylus\nB | reference 932",
+    "claim": "tablet B includes stylus."
+  },
+  {
+    "split": "paired",
+    "family": "tablet",
+    "case": 2,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | color blue\nA | reference 293\nC | stylus included\nC | reference 138\nB | no stylus\nB | reference 932",
+    "claim": "tablet A includes stylus."
+  },
+  {
+    "split": "paired",
+    "family": "tablet",
+    "case": 3,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | reference 194\nA | stylus included\nC | reference 738\nC | no stylus\nB | reference 679\nB | color blue",
+    "claim": "tablet A includes stylus."
+  },
+  {
+    "split": "paired",
+    "family": "tablet",
+    "case": 3,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | reference 194\nA | stylus included\nC | reference 738\nC | no stylus\nB | reference 679\nB | color blue",
+    "claim": "tablet C includes stylus."
+  },
+  {
+    "split": "paired",
+    "family": "tablet",
+    "case": 3,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | reference 194\nA | stylus included\nC | reference 738\nC | no stylus\nB | reference 679\nB | color blue",
+    "claim": "tablet B includes stylus."
+  },
+  {
+    "split": "paired",
+    "family": "monitor",
+    "case": 0,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | color blue\nA | reference 679\nC | no stand\nC | reference 898\nB | stand included\nB | reference 600",
+    "claim": "monitor B includes stand."
+  },
+  {
+    "split": "paired",
+    "family": "monitor",
+    "case": 0,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | color blue\nA | reference 679\nC | no stand\nC | reference 898\nB | stand included\nB | reference 600",
+    "claim": "monitor C includes stand."
+  },
+  {
+    "split": "paired",
+    "family": "monitor",
+    "case": 0,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | color blue\nA | reference 679\nC | no stand\nC | reference 898\nB | stand included\nB | reference 600",
+    "claim": "monitor A includes stand."
+  },
+  {
+    "split": "paired",
+    "family": "monitor",
+    "case": 1,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | reference 942\nA | no stand\nB | reference 943\nB | stand included\nC | reference 386\nC | color blue",
+    "claim": "monitor B includes stand."
+  },
+  {
+    "split": "paired",
+    "family": "monitor",
+    "case": 1,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | reference 942\nA | no stand\nB | reference 943\nB | stand included\nC | reference 386\nC | color blue",
+    "claim": "monitor A includes stand."
+  },
+  {
+    "split": "paired",
+    "family": "monitor",
+    "case": 1,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | reference 942\nA | no stand\nB | reference 943\nB | stand included\nC | reference 386\nC | color blue",
+    "claim": "monitor C includes stand."
+  },
+  {
+    "split": "paired",
+    "family": "monitor",
+    "case": 2,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | no stand\nA | reference 515\nC | color blue\nC | reference 662\nB | stand included\nB | reference 409",
+    "claim": "monitor B includes stand."
+  },
+  {
+    "split": "paired",
+    "family": "monitor",
+    "case": 2,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | no stand\nA | reference 515\nC | color blue\nC | reference 662\nB | stand included\nB | reference 409",
+    "claim": "monitor A includes stand."
+  },
+  {
+    "split": "paired",
+    "family": "monitor",
+    "case": 2,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | no stand\nA | reference 515\nC | color blue\nC | reference 662\nB | stand included\nB | reference 409",
+    "claim": "monitor C includes stand."
+  },
+  {
+    "split": "paired",
+    "family": "monitor",
+    "case": 3,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | reference 903\nA | stand included\nB | reference 264\nB | no stand\nC | reference 374\nC | color blue",
+    "claim": "monitor A includes stand."
+  },
+  {
+    "split": "paired",
+    "family": "monitor",
+    "case": 3,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | reference 903\nA | stand included\nB | reference 264\nB | no stand\nC | reference 374\nC | color blue",
+    "claim": "monitor B includes stand."
+  },
+  {
+    "split": "paired",
+    "family": "monitor",
+    "case": 3,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | reference 903\nA | stand included\nB | reference 264\nB | no stand\nC | reference 374\nC | color blue",
+    "claim": "monitor C includes stand."
+  },
+  {
+    "split": "paired",
+    "family": "router",
+    "case": 0,
+    "label": 0,
+    "layout": "grouped",
+    "source": "C | no cable\nC | reference 814\nA | color blue\nA | reference 750\nB | cable included\nB | reference 874",
+    "claim": "router B includes cable."
+  },
+  {
+    "split": "paired",
+    "family": "router",
+    "case": 0,
+    "label": 1,
+    "layout": "grouped",
+    "source": "C | no cable\nC | reference 814\nA | color blue\nA | reference 750\nB | cable included\nB | reference 874",
+    "claim": "router C includes cable."
+  },
+  {
+    "split": "paired",
+    "family": "router",
+    "case": 0,
+    "label": 2,
+    "layout": "grouped",
+    "source": "C | no cable\nC | reference 814\nA | color blue\nA | reference 750\nB | cable included\nB | reference 874",
+    "claim": "router A includes cable."
+  },
+  {
+    "split": "paired",
+    "family": "router",
+    "case": 1,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | reference 346\nA | color blue\nC | reference 926\nC | cable included\nB | reference 754\nB | no cable",
+    "claim": "router C includes cable."
+  },
+  {
+    "split": "paired",
+    "family": "router",
+    "case": 1,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | reference 346\nA | color blue\nC | reference 926\nC | cable included\nB | reference 754\nB | no cable",
+    "claim": "router B includes cable."
+  },
+  {
+    "split": "paired",
+    "family": "router",
+    "case": 1,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | reference 346\nA | color blue\nC | reference 926\nC | cable included\nB | reference 754\nB | no cable",
+    "claim": "router A includes cable."
+  },
+  {
+    "split": "paired",
+    "family": "router",
+    "case": 2,
+    "label": 0,
+    "layout": "grouped",
+    "source": "B | no cable\nB | reference 460\nA | color blue\nA | reference 745\nC | cable included\nC | reference 847",
+    "claim": "router C includes cable."
+  },
+  {
+    "split": "paired",
+    "family": "router",
+    "case": 2,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | no cable\nB | reference 460\nA | color blue\nA | reference 745\nC | cable included\nC | reference 847",
+    "claim": "router B includes cable."
+  },
+  {
+    "split": "paired",
+    "family": "router",
+    "case": 2,
+    "label": 2,
+    "layout": "grouped",
+    "source": "B | no cable\nB | reference 460\nA | color blue\nA | reference 745\nC | cable included\nC | reference 847",
+    "claim": "router A includes cable."
+  },
+  {
+    "split": "paired",
+    "family": "router",
+    "case": 3,
+    "label": 0,
+    "layout": "grouped",
+    "source": "C | reference 486\nC | no cable\nA | reference 839\nA | cable included\nB | reference 296\nB | color blue",
+    "claim": "router A includes cable."
+  },
+  {
+    "split": "paired",
+    "family": "router",
+    "case": 3,
+    "label": 1,
+    "layout": "grouped",
+    "source": "C | reference 486\nC | no cable\nA | reference 839\nA | cable included\nB | reference 296\nB | color blue",
+    "claim": "router C includes cable."
+  },
+  {
+    "split": "paired",
+    "family": "router",
+    "case": 3,
+    "label": 2,
+    "layout": "grouped",
+    "source": "C | reference 486\nC | no cable\nA | reference 839\nA | cable included\nB | reference 296\nB | color blue",
+    "claim": "router B includes cable."
+  },
+  {
+    "split": "ordinary",
+    "family": "phone",
+    "case": 0,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | color blue\nA | reference 365\nC | no charger\nC | reference 597\nB | charger included\nB | reference 623",
+    "claim": "phone B includes charger."
+  },
+  {
+    "split": "ordinary",
+    "family": "phone",
+    "case": 0,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | no charger\nB | reference 505\nC | color blue\nC | reference 590\nA | charger included\nA | reference 838",
+    "claim": "phone B includes charger."
+  },
+  {
+    "split": "ordinary",
+    "family": "phone",
+    "case": 0,
+    "label": 2,
+    "layout": "grouped",
+    "source": "B | no charger\nB | reference 297\nC | color blue\nC | reference 821\nA | charger included\nA | reference 229",
+    "claim": "phone C includes charger."
+  },
+  {
+    "split": "ordinary",
+    "family": "phone",
+    "case": 1,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | reference 220\nA | charger included\nC | reference 879\nC | no charger\nB | reference 607\nB | color blue",
+    "claim": "phone A includes charger."
+  },
+  {
+    "split": "ordinary",
+    "family": "phone",
+    "case": 1,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | reference 807\nB | no charger\nA | reference 914\nA | color blue\nC | reference 961\nC | charger included",
+    "claim": "phone B includes charger."
+  },
+  {
+    "split": "ordinary",
+    "family": "phone",
+    "case": 1,
+    "label": 2,
+    "layout": "grouped",
+    "source": "B | reference 290\nB | charger included\nA | reference 241\nA | color blue\nC | reference 987\nC | no charger",
+    "claim": "phone A includes charger."
+  },
+  {
+    "split": "ordinary",
+    "family": "phone",
+    "case": 2,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | charger included\nA | reference 469\nB | color blue\nB | reference 955\nC | no charger\nC | reference 273",
+    "claim": "phone A includes charger."
+  },
+  {
+    "split": "ordinary",
+    "family": "phone",
+    "case": 2,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | color blue\nB | reference 367\nC | charger included\nC | reference 137\nA | no charger\nA | reference 880",
+    "claim": "phone A includes charger."
+  },
+  {
+    "split": "ordinary",
+    "family": "phone",
+    "case": 2,
+    "label": 2,
+    "layout": "grouped",
+    "source": "C | charger included\nC | reference 115\nB | color blue\nB | reference 691\nA | no charger\nA | reference 594",
+    "claim": "phone B includes charger."
+  },
+  {
+    "split": "ordinary",
+    "family": "phone",
+    "case": 3,
+    "label": 0,
+    "layout": "grouped",
+    "source": "B | reference 585\nB | color blue\nA | reference 718\nA | charger included\nC | reference 740\nC | no charger",
+    "claim": "phone A includes charger."
+  },
+  {
+    "split": "ordinary",
+    "family": "phone",
+    "case": 3,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | reference 149\nB | charger included\nA | reference 766\nA | no charger\nC | reference 174\nC | color blue",
+    "claim": "phone A includes charger."
+  },
+  {
+    "split": "ordinary",
+    "family": "phone",
+    "case": 3,
+    "label": 2,
+    "layout": "grouped",
+    "source": "B | reference 975\nB | charger included\nC | reference 701\nC | no charger\nA | reference 620\nA | color blue",
+    "claim": "phone A includes charger."
+  },
+  {
+    "split": "ordinary",
+    "family": "watch",
+    "case": 0,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | timer included\nA | reference 889\nC | color blue\nC | reference 822\nB | no timer\nB | reference 278",
+    "claim": "watch A includes timer."
+  },
+  {
+    "split": "ordinary",
+    "family": "watch",
+    "case": 0,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | color blue\nB | reference 438\nA | timer included\nA | reference 500\nC | no timer\nC | reference 106",
+    "claim": "watch C includes timer."
+  },
+  {
+    "split": "ordinary",
+    "family": "watch",
+    "case": 0,
+    "label": 2,
+    "layout": "grouped",
+    "source": "B | color blue\nB | reference 383\nC | no timer\nC | reference 487\nA | timer included\nA | reference 845",
+    "claim": "watch B includes timer."
+  },
+  {
+    "split": "ordinary",
+    "family": "watch",
+    "case": 1,
+    "label": 0,
+    "layout": "grouped",
+    "source": "B | reference 149\nB | color blue\nA | reference 578\nA | no timer\nC | reference 779\nC | timer included",
+    "claim": "watch C includes timer."
+  },
+  {
+    "split": "ordinary",
+    "family": "watch",
+    "case": 1,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | reference 102\nA | color blue\nB | reference 419\nB | no timer\nC | reference 636\nC | timer included",
+    "claim": "watch B includes timer."
+  },
+  {
+    "split": "ordinary",
+    "family": "watch",
+    "case": 1,
+    "label": 2,
+    "layout": "grouped",
+    "source": "B | reference 660\nB | timer included\nC | reference 159\nC | color blue\nA | reference 560\nA | no timer",
+    "claim": "watch C includes timer."
+  },
+  {
+    "split": "ordinary",
+    "family": "watch",
+    "case": 2,
+    "label": 0,
+    "layout": "grouped",
+    "source": "B | no timer\nB | reference 829\nA | timer included\nA | reference 667\nC | color blue\nC | reference 776",
+    "claim": "watch A includes timer."
+  },
+  {
+    "split": "ordinary",
+    "family": "watch",
+    "case": 2,
+    "label": 1,
+    "layout": "grouped",
+    "source": "C | timer included\nC | reference 940\nA | color blue\nA | reference 668\nB | no timer\nB | reference 639",
+    "claim": "watch B includes timer."
+  },
+  {
+    "split": "ordinary",
+    "family": "watch",
+    "case": 2,
+    "label": 2,
+    "layout": "grouped",
+    "source": "B | timer included\nB | reference 830\nA | no timer\nA | reference 593\nC | color blue\nC | reference 380",
+    "claim": "watch C includes timer."
+  },
+  {
+    "split": "ordinary",
+    "family": "watch",
+    "case": 3,
+    "label": 0,
+    "layout": "grouped",
+    "source": "B | reference 179\nB | no timer\nA | reference 805\nA | color blue\nC | reference 717\nC | timer included",
+    "claim": "watch C includes timer."
+  },
+  {
+    "split": "ordinary",
+    "family": "watch",
+    "case": 3,
+    "label": 1,
+    "layout": "grouped",
+    "source": "C | reference 241\nC | color blue\nA | reference 881\nA | timer included\nB | reference 416\nB | no timer",
+    "claim": "watch B includes timer."
+  },
+  {
+    "split": "ordinary",
+    "family": "watch",
+    "case": 3,
+    "label": 2,
+    "layout": "grouped",
+    "source": "B | reference 507\nB | no timer\nA | reference 298\nA | timer included\nC | reference 526\nC | color blue",
+    "claim": "watch C includes timer."
+  },
+  {
+    "split": "ordinary",
+    "family": "radio",
+    "case": 0,
+    "label": 0,
+    "layout": "grouped",
+    "source": "C | no antenna\nC | reference 980\nA | antenna included\nA | reference 246\nB | color blue\nB | reference 732",
+    "claim": "radio A includes antenna."
+  },
+  {
+    "split": "ordinary",
+    "family": "radio",
+    "case": 0,
+    "label": 1,
+    "layout": "grouped",
+    "source": "C | color blue\nC | reference 593\nA | no antenna\nA | reference 235\nB | antenna included\nB | reference 521",
+    "claim": "radio A includes antenna."
+  },
+  {
+    "split": "ordinary",
+    "family": "radio",
+    "case": 0,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | no antenna\nA | reference 686\nC | color blue\nC | reference 676\nB | antenna included\nB | reference 916",
+    "claim": "radio C includes antenna."
+  },
+  {
+    "split": "ordinary",
+    "family": "radio",
+    "case": 1,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | reference 103\nA | antenna included\nC | reference 389\nC | color blue\nB | reference 898\nB | no antenna",
+    "claim": "radio A includes antenna."
+  },
+  {
+    "split": "ordinary",
+    "family": "radio",
+    "case": 1,
+    "label": 1,
+    "layout": "grouped",
+    "source": "C | reference 608\nC | no antenna\nA | reference 649\nA | color blue\nB | reference 966\nB | antenna included",
+    "claim": "radio C includes antenna."
+  },
+  {
+    "split": "ordinary",
+    "family": "radio",
+    "case": 1,
+    "label": 2,
+    "layout": "grouped",
+    "source": "B | reference 392\nB | color blue\nA | reference 689\nA | no antenna\nC | reference 193\nC | antenna included",
+    "claim": "radio B includes antenna."
+  },
+  {
+    "split": "ordinary",
+    "family": "radio",
+    "case": 2,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | color blue\nA | reference 994\nB | antenna included\nB | reference 302\nC | no antenna\nC | reference 300",
+    "claim": "radio B includes antenna."
+  },
+  {
+    "split": "ordinary",
+    "family": "radio",
+    "case": 2,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | color blue\nB | reference 329\nC | no antenna\nC | reference 962\nA | antenna included\nA | reference 853",
+    "claim": "radio C includes antenna."
+  },
+  {
+    "split": "ordinary",
+    "family": "radio",
+    "case": 2,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | no antenna\nA | reference 272\nB | antenna included\nB | reference 806\nC | color blue\nC | reference 120",
+    "claim": "radio C includes antenna."
+  },
+  {
+    "split": "ordinary",
+    "family": "radio",
+    "case": 3,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | reference 714\nA | antenna included\nB | reference 317\nB | color blue\nC | reference 129\nC | no antenna",
+    "claim": "radio A includes antenna."
+  },
+  {
+    "split": "ordinary",
+    "family": "radio",
+    "case": 3,
+    "label": 1,
+    "layout": "grouped",
+    "source": "C | reference 454\nC | antenna included\nB | reference 789\nB | color blue\nA | reference 124\nA | no antenna",
+    "claim": "radio A includes antenna."
+  },
+  {
+    "split": "ordinary",
+    "family": "radio",
+    "case": 3,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | reference 121\nA | color blue\nB | reference 421\nB | no antenna\nC | reference 747\nC | antenna included",
+    "claim": "radio A includes antenna."
+  },
+  {
+    "split": "ordinary",
+    "family": "tablet",
+    "case": 0,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | color blue\nA | reference 101\nB | no stylus\nB | reference 602\nC | stylus included\nC | reference 454",
+    "claim": "tablet C includes stylus."
+  },
+  {
+    "split": "ordinary",
+    "family": "tablet",
+    "case": 0,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | color blue\nB | reference 972\nC | no stylus\nC | reference 562\nA | stylus included\nA | reference 614",
+    "claim": "tablet C includes stylus."
+  },
+  {
+    "split": "ordinary",
+    "family": "tablet",
+    "case": 0,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | stylus included\nA | reference 463\nB | color blue\nB | reference 482\nC | no stylus\nC | reference 920",
+    "claim": "tablet B includes stylus."
+  },
+  {
+    "split": "ordinary",
+    "family": "tablet",
+    "case": 1,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | reference 767\nA | color blue\nB | reference 341\nB | stylus included\nC | reference 784\nC | no stylus",
+    "claim": "tablet B includes stylus."
+  },
+  {
+    "split": "ordinary",
+    "family": "tablet",
+    "case": 1,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | reference 277\nB | no stylus\nA | reference 632\nA | stylus included\nC | reference 833\nC | color blue",
+    "claim": "tablet B includes stylus."
+  },
+  {
+    "split": "ordinary",
+    "family": "tablet",
+    "case": 1,
+    "label": 2,
+    "layout": "grouped",
+    "source": "B | reference 302\nB | no stylus\nC | reference 344\nC | color blue\nA | reference 236\nA | stylus included",
+    "claim": "tablet C includes stylus."
+  },
+  {
+    "split": "ordinary",
+    "family": "tablet",
+    "case": 2,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | color blue\nA | reference 293\nC | stylus included\nC | reference 138\nB | no stylus\nB | reference 932",
+    "claim": "tablet C includes stylus."
+  },
+  {
+    "split": "ordinary",
+    "family": "tablet",
+    "case": 2,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | no stylus\nA | reference 881\nC | color blue\nC | reference 313\nB | stylus included\nB | reference 738",
+    "claim": "tablet A includes stylus."
+  },
+  {
+    "split": "ordinary",
+    "family": "tablet",
+    "case": 2,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | no stylus\nA | reference 778\nC | stylus included\nC | reference 267\nB | color blue\nB | reference 366",
+    "claim": "tablet B includes stylus."
+  },
+  {
+    "split": "ordinary",
+    "family": "tablet",
+    "case": 3,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | reference 194\nA | stylus included\nC | reference 738\nC | no stylus\nB | reference 679\nB | color blue",
+    "claim": "tablet A includes stylus."
+  },
+  {
+    "split": "ordinary",
+    "family": "tablet",
+    "case": 3,
+    "label": 1,
+    "layout": "grouped",
+    "source": "C | reference 536\nC | stylus included\nA | reference 632\nA | color blue\nB | reference 592\nB | no stylus",
+    "claim": "tablet B includes stylus."
+  },
+  {
+    "split": "ordinary",
+    "family": "tablet",
+    "case": 3,
+    "label": 2,
+    "layout": "grouped",
+    "source": "C | reference 258\nC | no stylus\nA | reference 546\nA | color blue\nB | reference 585\nB | stylus included",
+    "claim": "tablet A includes stylus."
+  },
+  {
+    "split": "ordinary",
+    "family": "monitor",
+    "case": 0,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | color blue\nA | reference 679\nC | no stand\nC | reference 898\nB | stand included\nB | reference 600",
+    "claim": "monitor B includes stand."
+  },
+  {
+    "split": "ordinary",
+    "family": "monitor",
+    "case": 0,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | no stand\nB | reference 195\nA | stand included\nA | reference 630\nC | color blue\nC | reference 798",
+    "claim": "monitor B includes stand."
+  },
+  {
+    "split": "ordinary",
+    "family": "monitor",
+    "case": 0,
+    "label": 2,
+    "layout": "grouped",
+    "source": "B | no stand\nB | reference 342\nA | color blue\nA | reference 670\nC | stand included\nC | reference 695",
+    "claim": "monitor A includes stand."
+  },
+  {
+    "split": "ordinary",
+    "family": "monitor",
+    "case": 1,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | reference 942\nA | no stand\nB | reference 943\nB | stand included\nC | reference 386\nC | color blue",
+    "claim": "monitor B includes stand."
+  },
+  {
+    "split": "ordinary",
+    "family": "monitor",
+    "case": 1,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | reference 202\nB | color blue\nA | reference 952\nA | stand included\nC | reference 960\nC | no stand",
+    "claim": "monitor C includes stand."
+  },
+  {
+    "split": "ordinary",
+    "family": "monitor",
+    "case": 1,
+    "label": 2,
+    "layout": "grouped",
+    "source": "C | reference 749\nC | stand included\nB | reference 529\nB | no stand\nA | reference 662\nA | color blue",
+    "claim": "monitor A includes stand."
+  },
+  {
+    "split": "ordinary",
+    "family": "monitor",
+    "case": 2,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | no stand\nA | reference 515\nC | color blue\nC | reference 662\nB | stand included\nB | reference 409",
+    "claim": "monitor B includes stand."
+  },
+  {
+    "split": "ordinary",
+    "family": "monitor",
+    "case": 2,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | stand included\nB | reference 409\nC | no stand\nC | reference 748\nA | color blue\nA | reference 689",
+    "claim": "monitor C includes stand."
+  },
+  {
+    "split": "ordinary",
+    "family": "monitor",
+    "case": 2,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | stand included\nA | reference 803\nC | color blue\nC | reference 193\nB | no stand\nB | reference 436",
+    "claim": "monitor C includes stand."
+  },
+  {
+    "split": "ordinary",
+    "family": "monitor",
+    "case": 3,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | reference 903\nA | stand included\nB | reference 264\nB | no stand\nC | reference 374\nC | color blue",
+    "claim": "monitor A includes stand."
+  },
+  {
+    "split": "ordinary",
+    "family": "monitor",
+    "case": 3,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | reference 655\nA | no stand\nB | reference 515\nB | color blue\nC | reference 474\nC | stand included",
+    "claim": "monitor A includes stand."
+  },
+  {
+    "split": "ordinary",
+    "family": "monitor",
+    "case": 3,
+    "label": 2,
+    "layout": "grouped",
+    "source": "C | reference 301\nC | no stand\nB | reference 718\nB | color blue\nA | reference 299\nA | stand included",
+    "claim": "monitor B includes stand."
+  },
+  {
+    "split": "ordinary",
+    "family": "router",
+    "case": 0,
+    "label": 0,
+    "layout": "grouped",
+    "source": "C | no cable\nC | reference 814\nA | color blue\nA | reference 750\nB | cable included\nB | reference 874",
+    "claim": "router B includes cable."
+  },
+  {
+    "split": "ordinary",
+    "family": "router",
+    "case": 0,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | cable included\nB | reference 959\nC | no cable\nC | reference 296\nA | color blue\nA | reference 870",
+    "claim": "router C includes cable."
+  },
+  {
+    "split": "ordinary",
+    "family": "router",
+    "case": 0,
+    "label": 2,
+    "layout": "grouped",
+    "source": "C | cable included\nC | reference 367\nA | color blue\nA | reference 170\nB | no cable\nB | reference 203",
+    "claim": "router A includes cable."
+  },
+  {
+    "split": "ordinary",
+    "family": "router",
+    "case": 1,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | reference 346\nA | color blue\nC | reference 926\nC | cable included\nB | reference 754\nB | no cable",
+    "claim": "router C includes cable."
+  },
+  {
+    "split": "ordinary",
+    "family": "router",
+    "case": 1,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | reference 387\nA | cable included\nC | reference 818\nC | color blue\nB | reference 446\nB | no cable",
+    "claim": "router B includes cable."
+  },
+  {
+    "split": "ordinary",
+    "family": "router",
+    "case": 1,
+    "label": 2,
+    "layout": "grouped",
+    "source": "C | reference 237\nC | cable included\nB | reference 819\nB | no cable\nA | reference 268\nA | color blue",
+    "claim": "router A includes cable."
+  },
+  {
+    "split": "ordinary",
+    "family": "router",
+    "case": 2,
+    "label": 0,
+    "layout": "grouped",
+    "source": "B | no cable\nB | reference 460\nA | color blue\nA | reference 745\nC | cable included\nC | reference 847",
+    "claim": "router C includes cable."
+  },
+  {
+    "split": "ordinary",
+    "family": "router",
+    "case": 2,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | cable included\nB | reference 524\nC | no cable\nC | reference 376\nA | color blue\nA | reference 686",
+    "claim": "router C includes cable."
+  },
+  {
+    "split": "ordinary",
+    "family": "router",
+    "case": 2,
+    "label": 2,
+    "layout": "grouped",
+    "source": "B | no cable\nB | reference 209\nC | cable included\nC | reference 900\nA | color blue\nA | reference 517",
+    "claim": "router A includes cable."
+  },
+  {
+    "split": "ordinary",
+    "family": "router",
+    "case": 3,
+    "label": 0,
+    "layout": "grouped",
+    "source": "C | reference 486\nC | no cable\nA | reference 839\nA | cable included\nB | reference 296\nB | color blue",
+    "claim": "router A includes cable."
+  },
+  {
+    "split": "ordinary",
+    "family": "router",
+    "case": 3,
+    "label": 1,
+    "layout": "grouped",
+    "source": "C | reference 562\nC | color blue\nA | reference 771\nA | no cable\nB | reference 348\nB | cable included",
+    "claim": "router A includes cable."
+  },
+  {
+    "split": "ordinary",
+    "family": "router",
+    "case": 3,
+    "label": 2,
+    "layout": "grouped",
+    "source": "B | reference 349\nB | no cable\nA | reference 247\nA | cable included\nC | reference 594\nC | color blue",
+    "claim": "router C includes cable."
+  },
+  {
+    "split": "adapt",
+    "family": "gallery",
+    "case": 0,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | capacity 80\nA | reference 365\nC | projector unavailable\nC | reference 597\nB | projector available\nB | reference 623",
+    "claim": "gallery room B offers projector."
+  },
+  {
+    "split": "adapt",
+    "family": "gallery",
+    "case": 0,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | capacity 80\nA | reference 365\nC | projector unavailable\nC | reference 597\nB | projector available\nB | reference 623",
+    "claim": "gallery room C offers projector."
+  },
+  {
+    "split": "adapt",
+    "family": "gallery",
+    "case": 0,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | capacity 80\nA | reference 365\nC | projector unavailable\nC | reference 597\nB | projector available\nB | reference 623",
+    "claim": "gallery room A offers projector."
+  },
+  {
+    "split": "adapt",
+    "family": "gallery",
+    "case": 1,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | reference 220\nA | projector available\nC | reference 879\nC | projector unavailable\nB | reference 607\nB | capacity 80",
+    "claim": "gallery room A offers projector."
+  },
+  {
+    "split": "adapt",
+    "family": "gallery",
+    "case": 1,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | reference 220\nA | projector available\nC | reference 879\nC | projector unavailable\nB | reference 607\nB | capacity 80",
+    "claim": "gallery room C offers projector."
+  },
+  {
+    "split": "adapt",
+    "family": "gallery",
+    "case": 1,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | reference 220\nA | projector available\nC | reference 879\nC | projector unavailable\nB | reference 607\nB | capacity 80",
+    "claim": "gallery room B offers projector."
+  },
+  {
+    "split": "adapt",
+    "family": "gallery",
+    "case": 2,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | projector available\nA | reference 469\nB | capacity 80\nB | reference 955\nC | projector unavailable\nC | reference 273",
+    "claim": "gallery room A offers projector."
+  },
+  {
+    "split": "adapt",
+    "family": "gallery",
+    "case": 2,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | projector available\nA | reference 469\nB | capacity 80\nB | reference 955\nC | projector unavailable\nC | reference 273",
+    "claim": "gallery room C offers projector."
+  },
+  {
+    "split": "adapt",
+    "family": "gallery",
+    "case": 2,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | projector available\nA | reference 469\nB | capacity 80\nB | reference 955\nC | projector unavailable\nC | reference 273",
+    "claim": "gallery room B offers projector."
+  },
+  {
+    "split": "adapt",
+    "family": "gallery",
+    "case": 3,
+    "label": 0,
+    "layout": "grouped",
+    "source": "B | reference 585\nB | capacity 80\nA | reference 718\nA | projector available\nC | reference 740\nC | projector unavailable",
+    "claim": "gallery room A offers projector."
+  },
+  {
+    "split": "adapt",
+    "family": "gallery",
+    "case": 3,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | reference 585\nB | capacity 80\nA | reference 718\nA | projector available\nC | reference 740\nC | projector unavailable",
+    "claim": "gallery room C offers projector."
+  },
+  {
+    "split": "adapt",
+    "family": "gallery",
+    "case": 3,
+    "label": 2,
+    "layout": "grouped",
+    "source": "B | reference 585\nB | capacity 80\nA | reference 718\nA | projector available\nC | reference 740\nC | projector unavailable",
+    "claim": "gallery room B offers projector."
+  },
+  {
+    "split": "adapt",
+    "family": "studio",
+    "case": 0,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | microphone available\nA | reference 889\nC | capacity 80\nC | reference 822\nB | microphone unavailable\nB | reference 278",
+    "claim": "studio room A offers microphone."
+  },
+  {
+    "split": "adapt",
+    "family": "studio",
+    "case": 0,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | microphone available\nA | reference 889\nC | capacity 80\nC | reference 822\nB | microphone unavailable\nB | reference 278",
+    "claim": "studio room B offers microphone."
+  },
+  {
+    "split": "adapt",
+    "family": "studio",
+    "case": 0,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | microphone available\nA | reference 889\nC | capacity 80\nC | reference 822\nB | microphone unavailable\nB | reference 278",
+    "claim": "studio room C offers microphone."
+  },
+  {
+    "split": "adapt",
+    "family": "studio",
+    "case": 1,
+    "label": 0,
+    "layout": "grouped",
+    "source": "B | reference 149\nB | capacity 80\nA | reference 578\nA | microphone unavailable\nC | reference 779\nC | microphone available",
+    "claim": "studio room C offers microphone."
+  },
+  {
+    "split": "adapt",
+    "family": "studio",
+    "case": 1,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | reference 149\nB | capacity 80\nA | reference 578\nA | microphone unavailable\nC | reference 779\nC | microphone available",
+    "claim": "studio room A offers microphone."
+  },
+  {
+    "split": "adapt",
+    "family": "studio",
+    "case": 1,
+    "label": 2,
+    "layout": "grouped",
+    "source": "B | reference 149\nB | capacity 80\nA | reference 578\nA | microphone unavailable\nC | reference 779\nC | microphone available",
+    "claim": "studio room B offers microphone."
+  },
+  {
+    "split": "adapt",
+    "family": "studio",
+    "case": 2,
+    "label": 0,
+    "layout": "grouped",
+    "source": "B | microphone unavailable\nB | reference 829\nA | microphone available\nA | reference 667\nC | capacity 80\nC | reference 776",
+    "claim": "studio room A offers microphone."
+  },
+  {
+    "split": "adapt",
+    "family": "studio",
+    "case": 2,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | microphone unavailable\nB | reference 829\nA | microphone available\nA | reference 667\nC | capacity 80\nC | reference 776",
+    "claim": "studio room B offers microphone."
+  },
+  {
+    "split": "adapt",
+    "family": "studio",
+    "case": 2,
+    "label": 2,
+    "layout": "grouped",
+    "source": "B | microphone unavailable\nB | reference 829\nA | microphone available\nA | reference 667\nC | capacity 80\nC | reference 776",
+    "claim": "studio room C offers microphone."
+  },
+  {
+    "split": "adapt",
+    "family": "studio",
+    "case": 3,
+    "label": 0,
+    "layout": "grouped",
+    "source": "B | reference 179\nB | microphone unavailable\nA | reference 805\nA | capacity 80\nC | reference 717\nC | microphone available",
+    "claim": "studio room C offers microphone."
+  },
+  {
+    "split": "adapt",
+    "family": "studio",
+    "case": 3,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | reference 179\nB | microphone unavailable\nA | reference 805\nA | capacity 80\nC | reference 717\nC | microphone available",
+    "claim": "studio room B offers microphone."
+  },
+  {
+    "split": "adapt",
+    "family": "studio",
+    "case": 3,
+    "label": 2,
+    "layout": "grouped",
+    "source": "B | reference 179\nB | microphone unavailable\nA | reference 805\nA | capacity 80\nC | reference 717\nC | microphone available",
+    "claim": "studio room A offers microphone."
+  },
+  {
+    "split": "venue",
+    "family": "theater",
+    "case": 0,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | capacity 80\nA | reference 365\nC | piano unavailable\nC | reference 597\nB | piano available\nB | reference 623",
+    "claim": "theater room B offers piano."
+  },
+  {
+    "split": "venue",
+    "family": "theater",
+    "case": 0,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | capacity 80\nA | reference 365\nC | piano unavailable\nC | reference 597\nB | piano available\nB | reference 623",
+    "claim": "theater room C offers piano."
+  },
+  {
+    "split": "venue",
+    "family": "theater",
+    "case": 0,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | capacity 80\nA | reference 365\nC | piano unavailable\nC | reference 597\nB | piano available\nB | reference 623",
+    "claim": "theater room A offers piano."
+  },
+  {
+    "split": "venue",
+    "family": "theater",
+    "case": 1,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | reference 220\nA | piano available\nC | reference 879\nC | piano unavailable\nB | reference 607\nB | capacity 80",
+    "claim": "theater room A offers piano."
+  },
+  {
+    "split": "venue",
+    "family": "theater",
+    "case": 1,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | reference 220\nA | piano available\nC | reference 879\nC | piano unavailable\nB | reference 607\nB | capacity 80",
+    "claim": "theater room C offers piano."
+  },
+  {
+    "split": "venue",
+    "family": "theater",
+    "case": 1,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | reference 220\nA | piano available\nC | reference 879\nC | piano unavailable\nB | reference 607\nB | capacity 80",
+    "claim": "theater room B offers piano."
+  },
+  {
+    "split": "venue",
+    "family": "theater",
+    "case": 2,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | piano available\nA | reference 469\nB | capacity 80\nB | reference 955\nC | piano unavailable\nC | reference 273",
+    "claim": "theater room A offers piano."
+  },
+  {
+    "split": "venue",
+    "family": "theater",
+    "case": 2,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | piano available\nA | reference 469\nB | capacity 80\nB | reference 955\nC | piano unavailable\nC | reference 273",
+    "claim": "theater room C offers piano."
+  },
+  {
+    "split": "venue",
+    "family": "theater",
+    "case": 2,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | piano available\nA | reference 469\nB | capacity 80\nB | reference 955\nC | piano unavailable\nC | reference 273",
+    "claim": "theater room B offers piano."
+  },
+  {
+    "split": "venue",
+    "family": "theater",
+    "case": 3,
+    "label": 0,
+    "layout": "grouped",
+    "source": "B | reference 585\nB | capacity 80\nA | reference 718\nA | piano available\nC | reference 740\nC | piano unavailable",
+    "claim": "theater room A offers piano."
+  },
+  {
+    "split": "venue",
+    "family": "theater",
+    "case": 3,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | reference 585\nB | capacity 80\nA | reference 718\nA | piano available\nC | reference 740\nC | piano unavailable",
+    "claim": "theater room C offers piano."
+  },
+  {
+    "split": "venue",
+    "family": "theater",
+    "case": 3,
+    "label": 2,
+    "layout": "grouped",
+    "source": "B | reference 585\nB | capacity 80\nA | reference 718\nA | piano available\nC | reference 740\nC | piano unavailable",
+    "claim": "theater room B offers piano."
+  },
+  {
+    "split": "venue",
+    "family": "museum",
+    "case": 0,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | podium available\nA | reference 889\nC | capacity 80\nC | reference 822\nB | podium unavailable\nB | reference 278",
+    "claim": "museum room A offers podium."
+  },
+  {
+    "split": "venue",
+    "family": "museum",
+    "case": 0,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | podium available\nA | reference 889\nC | capacity 80\nC | reference 822\nB | podium unavailable\nB | reference 278",
+    "claim": "museum room B offers podium."
+  },
+  {
+    "split": "venue",
+    "family": "museum",
+    "case": 0,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | podium available\nA | reference 889\nC | capacity 80\nC | reference 822\nB | podium unavailable\nB | reference 278",
+    "claim": "museum room C offers podium."
+  },
+  {
+    "split": "venue",
+    "family": "museum",
+    "case": 1,
+    "label": 0,
+    "layout": "grouped",
+    "source": "B | reference 149\nB | capacity 80\nA | reference 578\nA | podium unavailable\nC | reference 779\nC | podium available",
+    "claim": "museum room C offers podium."
+  },
+  {
+    "split": "venue",
+    "family": "museum",
+    "case": 1,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | reference 149\nB | capacity 80\nA | reference 578\nA | podium unavailable\nC | reference 779\nC | podium available",
+    "claim": "museum room A offers podium."
+  },
+  {
+    "split": "venue",
+    "family": "museum",
+    "case": 1,
+    "label": 2,
+    "layout": "grouped",
+    "source": "B | reference 149\nB | capacity 80\nA | reference 578\nA | podium unavailable\nC | reference 779\nC | podium available",
+    "claim": "museum room B offers podium."
+  },
+  {
+    "split": "venue",
+    "family": "museum",
+    "case": 2,
+    "label": 0,
+    "layout": "grouped",
+    "source": "B | podium unavailable\nB | reference 829\nA | podium available\nA | reference 667\nC | capacity 80\nC | reference 776",
+    "claim": "museum room A offers podium."
+  },
+  {
+    "split": "venue",
+    "family": "museum",
+    "case": 2,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | podium unavailable\nB | reference 829\nA | podium available\nA | reference 667\nC | capacity 80\nC | reference 776",
+    "claim": "museum room B offers podium."
+  },
+  {
+    "split": "venue",
+    "family": "museum",
+    "case": 2,
+    "label": 2,
+    "layout": "grouped",
+    "source": "B | podium unavailable\nB | reference 829\nA | podium available\nA | reference 667\nC | capacity 80\nC | reference 776",
+    "claim": "museum room C offers podium."
+  },
+  {
+    "split": "venue",
+    "family": "museum",
+    "case": 3,
+    "label": 0,
+    "layout": "grouped",
+    "source": "B | reference 179\nB | podium unavailable\nA | reference 805\nA | capacity 80\nC | reference 717\nC | podium available",
+    "claim": "museum room C offers podium."
+  },
+  {
+    "split": "venue",
+    "family": "museum",
+    "case": 3,
+    "label": 1,
+    "layout": "grouped",
+    "source": "B | reference 179\nB | podium unavailable\nA | reference 805\nA | capacity 80\nC | reference 717\nC | podium available",
+    "claim": "museum room B offers podium."
+  },
+  {
+    "split": "venue",
+    "family": "museum",
+    "case": 3,
+    "label": 2,
+    "layout": "grouped",
+    "source": "B | reference 179\nB | podium unavailable\nA | reference 805\nA | capacity 80\nC | reference 717\nC | podium available",
+    "claim": "museum room A offers podium."
+  },
+  {
+    "split": "venue",
+    "family": "library",
+    "case": 0,
+    "label": 0,
+    "layout": "grouped",
+    "source": "C | whiteboard unavailable\nC | reference 980\nA | whiteboard available\nA | reference 246\nB | capacity 80\nB | reference 732",
+    "claim": "library room A offers whiteboard."
+  },
+  {
+    "split": "venue",
+    "family": "library",
+    "case": 0,
+    "label": 1,
+    "layout": "grouped",
+    "source": "C | whiteboard unavailable\nC | reference 980\nA | whiteboard available\nA | reference 246\nB | capacity 80\nB | reference 732",
+    "claim": "library room C offers whiteboard."
+  },
+  {
+    "split": "venue",
+    "family": "library",
+    "case": 0,
+    "label": 2,
+    "layout": "grouped",
+    "source": "C | whiteboard unavailable\nC | reference 980\nA | whiteboard available\nA | reference 246\nB | capacity 80\nB | reference 732",
+    "claim": "library room B offers whiteboard."
+  },
+  {
+    "split": "venue",
+    "family": "library",
+    "case": 1,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | reference 103\nA | whiteboard available\nC | reference 389\nC | capacity 80\nB | reference 898\nB | whiteboard unavailable",
+    "claim": "library room A offers whiteboard."
+  },
+  {
+    "split": "venue",
+    "family": "library",
+    "case": 1,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | reference 103\nA | whiteboard available\nC | reference 389\nC | capacity 80\nB | reference 898\nB | whiteboard unavailable",
+    "claim": "library room B offers whiteboard."
+  },
+  {
+    "split": "venue",
+    "family": "library",
+    "case": 1,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | reference 103\nA | whiteboard available\nC | reference 389\nC | capacity 80\nB | reference 898\nB | whiteboard unavailable",
+    "claim": "library room C offers whiteboard."
+  },
+  {
+    "split": "venue",
+    "family": "library",
+    "case": 2,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | capacity 80\nA | reference 994\nB | whiteboard available\nB | reference 302\nC | whiteboard unavailable\nC | reference 300",
+    "claim": "library room B offers whiteboard."
+  },
+  {
+    "split": "venue",
+    "family": "library",
+    "case": 2,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | capacity 80\nA | reference 994\nB | whiteboard available\nB | reference 302\nC | whiteboard unavailable\nC | reference 300",
+    "claim": "library room C offers whiteboard."
+  },
+  {
+    "split": "venue",
+    "family": "library",
+    "case": 2,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | capacity 80\nA | reference 994\nB | whiteboard available\nB | reference 302\nC | whiteboard unavailable\nC | reference 300",
+    "claim": "library room A offers whiteboard."
+  },
+  {
+    "split": "venue",
+    "family": "library",
+    "case": 3,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | reference 714\nA | whiteboard available\nB | reference 317\nB | capacity 80\nC | reference 129\nC | whiteboard unavailable",
+    "claim": "library room A offers whiteboard."
+  },
+  {
+    "split": "venue",
+    "family": "library",
+    "case": 3,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | reference 714\nA | whiteboard available\nB | reference 317\nB | capacity 80\nC | reference 129\nC | whiteboard unavailable",
+    "claim": "library room C offers whiteboard."
+  },
+  {
+    "split": "venue",
+    "family": "library",
+    "case": 3,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | reference 714\nA | whiteboard available\nB | reference 317\nB | capacity 80\nC | reference 129\nC | whiteboard unavailable",
+    "claim": "library room B offers whiteboard."
+  },
+  {
+    "split": "venue",
+    "family": "hotel",
+    "case": 0,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | capacity 80\nA | reference 101\nB | screen unavailable\nB | reference 602\nC | screen available\nC | reference 454",
+    "claim": "hotel room C offers screen."
+  },
+  {
+    "split": "venue",
+    "family": "hotel",
+    "case": 0,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | capacity 80\nA | reference 101\nB | screen unavailable\nB | reference 602\nC | screen available\nC | reference 454",
+    "claim": "hotel room B offers screen."
+  },
+  {
+    "split": "venue",
+    "family": "hotel",
+    "case": 0,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | capacity 80\nA | reference 101\nB | screen unavailable\nB | reference 602\nC | screen available\nC | reference 454",
+    "claim": "hotel room A offers screen."
+  },
+  {
+    "split": "venue",
+    "family": "hotel",
+    "case": 1,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | reference 767\nA | capacity 80\nB | reference 341\nB | screen available\nC | reference 784\nC | screen unavailable",
+    "claim": "hotel room B offers screen."
+  },
+  {
+    "split": "venue",
+    "family": "hotel",
+    "case": 1,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | reference 767\nA | capacity 80\nB | reference 341\nB | screen available\nC | reference 784\nC | screen unavailable",
+    "claim": "hotel room C offers screen."
+  },
+  {
+    "split": "venue",
+    "family": "hotel",
+    "case": 1,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | reference 767\nA | capacity 80\nB | reference 341\nB | screen available\nC | reference 784\nC | screen unavailable",
+    "claim": "hotel room A offers screen."
+  },
+  {
+    "split": "venue",
+    "family": "hotel",
+    "case": 2,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | capacity 80\nA | reference 293\nC | screen available\nC | reference 138\nB | screen unavailable\nB | reference 932",
+    "claim": "hotel room C offers screen."
+  },
+  {
+    "split": "venue",
+    "family": "hotel",
+    "case": 2,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | capacity 80\nA | reference 293\nC | screen available\nC | reference 138\nB | screen unavailable\nB | reference 932",
+    "claim": "hotel room B offers screen."
+  },
+  {
+    "split": "venue",
+    "family": "hotel",
+    "case": 2,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | capacity 80\nA | reference 293\nC | screen available\nC | reference 138\nB | screen unavailable\nB | reference 932",
+    "claim": "hotel room A offers screen."
+  },
+  {
+    "split": "venue",
+    "family": "hotel",
+    "case": 3,
+    "label": 0,
+    "layout": "grouped",
+    "source": "A | reference 194\nA | screen available\nC | reference 738\nC | screen unavailable\nB | reference 679\nB | capacity 80",
+    "claim": "hotel room A offers screen."
+  },
+  {
+    "split": "venue",
+    "family": "hotel",
+    "case": 3,
+    "label": 1,
+    "layout": "grouped",
+    "source": "A | reference 194\nA | screen available\nC | reference 738\nC | screen unavailable\nB | reference 679\nB | capacity 80",
+    "claim": "hotel room C offers screen."
+  },
+  {
+    "split": "venue",
+    "family": "hotel",
+    "case": 3,
+    "label": 2,
+    "layout": "grouped",
+    "source": "A | reference 194\nA | screen available\nC | reference 738\nC | screen unavailable\nB | reference 679\nB | capacity 80",
+    "claim": "hotel room B offers screen."
+  }
+]
