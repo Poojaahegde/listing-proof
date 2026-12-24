@@ -2,7 +2,7 @@
 
 **Would you let an AI publish a product claim just because it found a matching quote?**
 
-[Review one claim](https://poojahegdeportfolio.netlify.app/cases/listing-proof) · [Compare product families](https://poojahegdeportfolio.netlify.app/#evaluation) · [Read the research memo](https://poojahegdeportfolio.netlify.app/artifacts/listing-proof-memo.pdf)
+[Review one claim](https://poojaahegde.github.io/listing-proof/) · [Compare product families](https://poojaahegde.github.io/listing-proof/#benchmarks) · [Read the research memo](listing-proof-memo.pdf)
 
 I built a seller review tool after noticing how easy it is to quote the right words about the wrong product. The seller sees the source beside each verdict and keeps the final decision.
 
